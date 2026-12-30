@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en" data-base="/wiki/">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>When is a local homeomorphism between topological spaces a covering map? · ℝ²</title>
+    <link rel="stylesheet" href="/wiki/style.css">
+
+    
+    <style>
+      :root {
+        --reading-size: 18px;
+        --leading: 1.65;
+        --measure: none;
+      }
+    </style>
+  </head>
+
+  <body data-font="sans" data-paper="auto">
+    
+    <aside id="rail">
+      <header>
+        <a href="/wiki/" class="brand">ℝ²</a>
+        <a href="/wiki/">Math wiki</a>
+        <button id="hide" title="Hide graph" aria-label="Hide graph">
+          <svg><use href="#sidebar"/></svg>
+        </button>
+      </header>
+
+      
+
+      <label class="search">
+        <svg><use href="#search"/></svg>
+        <input id="note-search" type="search" placeholder="Search notes" aria-label="Search notes">
+        <kbd>/</kbd>
+      </label>
+
+      <div class="key">
+        <a href="/wiki/">All 21 notes</a>
+      </div>
+
+      
+      <nav id="parent-graph" aria-label="Parent graph"></nav>
+      <div
+        id="resize"
+        role="separator"
+        aria-label="Resize graph"
+        aria-orientation="vertical"
+        tabindex="0"
+      ></div>
+    </aside>
+
+    
+    <div id="workspace">
+      <div id="trail">
+        <button id="toggle" title="Show graph" aria-label="Show graph">
+          <svg><use href="#sidebar"/></svg>
+        </button>
+      </div>
+
+      <div id="stack" data-pane-width="auto">
+        
+          <section class="panel" data-id="cvq5Fz2jsXyen5CUm4VcJG">
+            
+            <button class="spine" title="When is a local homeomorphism between topological spaces a covering map?">
+              <svg><use href="#file"/></svg>
+              <span>When is a local homeomorphism between topological spaces a covering map?</span>
+            </button>
+
+            <div class="bar">
+              <button class="prev" title="Back" aria-label="Back">
+                <svg><use href="#back"/></svg>
+              </button>
+              <button class="forward" title="Forward" aria-label="Forward">
+                <svg><use href="#back"/></svg>
+              </button>
+              <button class="expand" title="Full width" aria-label="Full width">
+                <svg><use href="#expand"/></svg>
+              </button>
+              <button class="close" aria-label="Close note" title="Close note">×</button>
+            </div>
+
+            
+            <main class="">
+              <h1>When is a local homeomorphism between topological spaces a covering map?</h1>
+
+              
+                <div class="crumb">
+                  
+                    <a href="/wiki/4TpHFcU8ZJcn0MUEqGhZvn/">Covering space of a topological space</a> · 
+                  
+                    <a href="/wiki/2tbOvjKnV64PZNPNj9y1WP/">Local homeomorphisms between topological spaces</a>
+                  
+                </div>
+              
+
+              <article>
+                <h2 id="when domain is compact">when domain is compact</h2>
+<div class="callout" data-kind="theorem"><div class="callout-title"><span class="kind"><span>Theorem.</span></span><span class="caption">Let $X,Y$ be Hausdorff spaces where $X$ is compact and $Y$ is connected. Then a local homeomorphism $$ f:X\to Y $$ is a covering map.</span></div></div>
+<ul>
+<li class="idea" aria-label="Idea">Let $f:X\to Y$ be a local homeomorphism.
+<ul>
+<li>As local homeomorphism is open, we have $f(X)$ is both open and closed (because $X$ is compact and $Y$ is Hausdorff).
+<ul>
+<li>Thus by connectedness of $Y$ we have $Y=f(X)$.</li>
+</ul>
+</li>
+<li>As $y\in Y$ is closed, we have $f^{-1}(y)$ is a closed subset of compact $X$ $\implies$ $f^{-1}(y)$ is compact.
+<ul>
+<li>As $f$ is a local homeomorphism, for every $x\in f^{-1}(y)$ there is a $U_{x} \subseteq Y$ such that $$ f:U_{x}\to f(U_{x}) $$ is a homeomorphism, in particular a bijection, so $f^{-1}(y)\cap U_{x}=\left\{ x \right\}$.</li>
+<li>Thus $f^{-1}(y)$ is compact and discrete so it is finite.</li>
+</ul>
+</li>
+<li>Let $$ f^{-1}(y)= \left\{ x_{1},\dots,x_{n} \right\} $$ where $x_{j}$ are all distinct points of $f$.
+<ul>
+<li>We have onb $U_{x_{j}}$ of each $x_{j}$ such that $$f: U_{x_{j}}\to f(U_{x_{j}}) $$ is a homeomorphism.</li>
+<li>Now consider $$ V_{y}:= \left( \bigcap_{1\leq i\leq n} \underbrace{ f\left(U _{n} \right) }_{ \text{open} }  \right) \setminus f \left( X  \setminus \bigcup_{1\leq i\leq n}U_{n} \right)  $$</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<h2 id="surjective local homeomorphisms with constant finite fiber cardinality">surjective local homeomorphisms with constant finite fiber cardinality</h2>
+<div class="callout" data-kind="theorem"><div class="callout-title"><span class="kind"><span>Theorem.</span></span><span class="caption">Let $X,Y$ be Hausdorff spaces and $$ f:X\to Y $$ be a surjective local homeomorphism such that $\left\vert f^{-1}(y) \right\vert=n\in \Z_{&gt;0}$ for all $y\in Y$ ($\iff$ fibers are compact and have constant cardinality). Then $f$ is a finite covering map.</span></div></div>
+<ul>
+<li class="idea" aria-label="Idea">Let $$ f^{-1}(y) = \left\{ x_{1},\dots,x_{n} \right\} $$
+<ul>
+<li>Let $V_{i}$ be a onb of $x_{i}$ such that $\left\{ V_{i} \right\}$ is pairwise disjoint and $f \vert_{V_{i}}$ is a homeomorphism onto its image.</li>
+<li>Let $$ U_{y} := \bigcup_{1\leq i\leq n} f(V_{i}) $$</li>
+<li>Then if $y_{1}\in  U_{y} := \bigcup_{1\leq i\leq n} f(V_{i})$ we have $$ f^{-1}(y_{1}) \cap \bigsqcup_{1\leq i\leq n} V_{i} = \left\{ v_{1},\dots,v_{n} \right\}$$</li>
+<li>But as $\left\vert f^{-1}(y_{1}) \right\vert=n$ then $$ f^{-1} (y_{1}) = \left\{ v_{1},\dots,v_{n}\right\} \subseteq \bigsqcup_{1\leq i\leq n} V_{i} $$ for any $y_{1}\in U_{y}$.</li>
+<li>Thus $$ f^{-1}(U_{y}) \subseteq \bigsqcup_{1\leq i\leq n} V_{i} $$</li>
+</ul>
+</li>
+</ul>
+<p><sup class="fn-ref" id="fn-cvq5Fz2jsXyen5CUm4VcJG-1-ref-1"><a href="#fn-cvq5Fz2jsXyen5CUm4VcJG-1" aria-label="Footnote 1">1</a></sup></p>
+<h2 id="when the map is proper">when the map is proper</h2>
+<p><sup class="fn-ref" id="fn-cvq5Fz2jsXyen5CUm4VcJG-2-ref-1"><a href="#fn-cvq5Fz2jsXyen5CUm4VcJG-2" aria-label="Footnote 2">2</a></sup></p>
+<div class="callout" data-kind="theorem"><div class="callout-title"><span class="kind"><span>Theorem.</span></span><span class="caption">Let $X,Y$ be connected, locally path-connected and compactly generated Hausdorff spaces. Then a <strong>proper</strong> local homeomorphism $$ f:X\to Y $$ ($\iff$ closed local homeomorphism with finite fibers) is a covering map.</span></div></div>
+<section class="footnotes" aria-label="Footnotes"><ol><li id="fn-cvq5Fz2jsXyen5CUm4VcJG-1" tabindex="-1"><a href="https://math.stackexchange.com/a/3967190">https://math.stackexchange.com/a/3967190</a> <a class="fn-back" href="#fn-cvq5Fz2jsXyen5CUm4VcJG-1-ref-1" aria-label="Back to reference 1">↩</a></li><li id="fn-cvq5Fz2jsXyen5CUm4VcJG-2" tabindex="-1"><cite>John M. Lee.Introduction to Topological Manifolds-Springer-Verlag New York (2011), p.303</cite> <a class="fn-back" href="#fn-cvq5Fz2jsXyen5CUm4VcJG-2-ref-1" aria-label="Back to reference 2">↩</a></li></ol></section>
+              </article>
+
+              
+            </main>
+          </section>
+        
+      </div>
+    </div>
+
+    
+    <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+      <symbol id="file" viewBox="0 0 24 24">
+        <path d="M6 3h8l5 5v13H6zM14 3v6h5"/>
+      </symbol>
+      <symbol id="sidebar" viewBox="0 0 24 24">
+        <rect x="2" y="4" width="20" height="16" rx="2"/><path d="M9 4v16"/>
+      </symbol>
+      <symbol id="expand" viewBox="0 0 24 24">
+        <path d="M9 4H4v5m11-5h5v5M4 15v5h5m6 0h5v-5"/>
+      </symbol>
+      <symbol id="contract" viewBox="0 0 24 24">
+        <path d="M4 9h5V4m6 0v5h5M4 15h5v5m6 0v-5h5"/>
+      </symbol>
+      <symbol id="back" viewBox="0 0 24 24">
+        <path d="M20 12H4m7-7-7 7 7 7"/>
+      </symbol>
+      <symbol id="search" viewBox="0 0 24 24">
+        <circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/>
+      </symbol>
+    </svg>
+
+    
+    <script>
+      window.MathJax = {
+        tex: {
+          inlineMath: [["$", "$"]],
+          
+          macros: { xRightarrow: ["\\overset{#1}{\\Longrightarrow}", 1] },
+          
+        },
+        svg: { fontCache: "local" },
+        options: { enableMenu: false },
+        startup: {
+          async pageReady() {
+            await MathJax.tex2svgPromise("\\newcommand{\\N}{\\mathbb{N}}\n\\newcommand{\\Q}{\\mathbb{Q}}\n\\newcommand{\\Z}{\\mathbb{Z}}\n\\newcommand{\\R}{\\mathbb{R}}\n\\newcommand{\\C}{\\mathbb{C}}\n\\newcommand{\\H}{\\mathbb{H}}\n\\newcommand{\\O}{\\mathbb{O}}\n\\newcommand{\\F}{\\mathbb{F}}\n\\newcommand{\\g}{\\text{g}}\n\n\\newcommand{\\cosec}[1]{\\mathrm{cosec} #1}\n\n% Derivatives\n\n\\newcommand{\\dd}{\\mathrm{d}}\n\\newcommand{\\ddn}[2]{\\mathrm{d}^{#1} #2}\n\n\\newcommand{\\dv}[1]{\\frac{\\mathrm{d}}{\\mathrm{d} #1}}\n\\newcommand{\\dvf}[2]{\\frac{\\mathrm{d} #1}{\\mathrm{d} #2}}\n\\newcommand{\\dvfn}[3]{\\frac{\\mathrm{d}^{#1} #2}{\\mathrm{d} #3^{#1}}}\n\n\\newcommand{\\pdvf}[2]{\\frac{\\partial #1}{\\partial #2}}\n\\newcommand{\\dpartial}{\\overset{ \\int  }{\\partial}}\n\\newcommand{\\dpvf}[2]{\\frac{\\dpartial #1}{\\partial #2}}\n\n\\newcommand{\\DD}{\\mathfrak{D}}\n\n\n\\newcommand{\\xsim}[1]{\\overset{#1}{\\sim}}\n\n% Algebra\n\\newcommand{\\ip}[1]{\\left\\langle #1 \\right\\rangle}\n\\newcommand{\\norm}[1]{\\left\\Vert #1 \\right\\Vert}\n\n\\newcommand{\\orb}[2]{\\mathrm{orb}_#1 (#2)}\n\\newcommand{\\stab}[2]{\\mathrm{stab}_#1 (#2)}\n\n\\newcommand{\\coker}{\\mathrm{coker}}\n\n\n% Categories\n% \\renewcommand{\\hom}[1]{\\mathsf{Hom_{\\Large #1}}}\n\\newcommand{\\mor}[1]{\\mathrm{#1}}\n\\newcommand{\\cat}[1]{\\mathsf{#1}}\n\n\\newcommand{\\nrm}[1]{\\text{#1 }}\n\\newcommand{\\nit}[1]{\\mathit{#1}}\n\\newcommand{\\nsf}[1]{\\mathsf{#1}}\n\\newcommand{\\nbit}[1]{\\mathbfit{#1}}\n\\newcommand{\\goth}[1]{\\mathfrak{#1}}\n\\newcommand{\\sct}[1][ ]{\\mathbfsfup{\\Gamma #1}}\n\\newcommand{\\mdu}[2]{\\mathop{Mod}_{#1}^{#2}}\n\n\\newcommand{\\isom}{\\cong}\n\\newcommand{\\im}{\\mathrm{im}\\ }\n\n\\def \\T {T}\n\n% Symbol font\n\\newcommand{\\LMsymbol}[1]{\\unicode[Mono]{#1}}\n\n% Save original symbols\n\\let\\LMin\\in\n\\let\\LMnotin\\notin\n\\let\\LMexists\\exists\n\\let\\LMforall\\forall\n\\let\\LMemptyset\\emptyset\n\\let\\LMvarnothing\\varnothing\n\\let\\LMland\\land\n\\let\\LMwedge\\wedge\n\\let\\LMlor\\lor\n\\let\\LMvee\\vee\n\\let\\LMsim\\sim\n\\let\\LMto\\to\n\\let\\LMrightarrow\\rightarrow\n\\let\\LMleftrightarrow\\leftrightarrow\n\n\\newcommand{\\lm}[1]{%\n  % Substitute symbols\n  \\def\\in{\\mathrel{\\LMsymbol{x2208}}}%\n  \\def\\notin{\\mathrel{\\LMsymbol{x2209}}}%\n  \\def\\exists{\\LMsymbol{x2203}}%\n  \\def\\forall{\\LMsymbol{x2200}}%\n  \\def\\emptyset{\\LMsymbol{x2205}}%\n  \\def\\varnothing{\\LMsymbol{x2205}}%\n  \\def\\land{\\mathbin{\\LMsymbol{x2227}}}%\n  \\let\\wedge\\land\n  \\def\\lor{\\mathbin{\\LMsymbol{x2228}}}%\n  \\let\\vee\\lor\n  \\def\\sim{\\mathrel{\\LMsymbol{x223C}}}%\n  \\def\\to{\\mathrel{\\LMsymbol{x2192}}}%\n  \\let\\rightarrow\\to\n  \\def\\leftrightarrow{\\mathrel{\\LMsymbol{x2194}}}%\n  % Render\n  \\boxed{\\mathtt{#1}}%\n  % Restore originals\n  \\let\\in\\LMin\n  \\let\\notin\\LMnotin\n  \\let\\exists\\LMexists\n  \\let\\forall\\LMforall\n  \\let\\emptyset\\LMemptyset\n  \\let\\varnothing\\LMvarnothing\n  \\let\\land\\LMland\n  \\let\\wedge\\LMwedge\n  \\let\\lor\\LMlor\n  \\let\\vee\\LMvee\n  \\let\\sim\\LMsim\n  \\let\\to\\LMto\n  \\let\\rightarrow\\LMrightarrow\n  \\let\\leftrightarrow\\LMleftrightarrow\n}\n\n\\newcommand{\\ln}[1]{  \\left\\langle \\bbox[#424242, 5px]{\\mathtt{#1}} \\right\\rangle}\n\n% cd\n\n% \\newcommand{\\ra}[1]{\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\xrightarrow{\\quad#1\\quad}\\!\\!\\!\\!\\!\\!\\!\\!}\n% \\newcommand{\\da}[1]{\\left\\downarrow{\\scriptstyle#1}\\vphantom{\\displaystyle\\int_0^1}\\right.}\n% \\newcommand{\\ua}[1]{\\left\\uparrow{\\scriptstyle#1}\\vphantom{\\displaystyle\\int_0^1}\\right.}\n\n\n\\newcommand{\\ra}[1]{\\kern-1.5ex\\xrightarrow{\\ \\ #1\\ \\ }\\phantom{}\\kern-1.5ex}\n\\newcommand{\\ras}[1]{\\kern-1.5ex\\xrightarrow{\\ \\ \\smash{#1}\\ \\ }\\phantom{}\\kern-1.5ex}\n\\newcommand{\\da}[1]{\\bigg\\downarrow\\raise.5ex\\rlap{\\scriptstyle#1}}\n\\newcommand{\\ua}[1]{\\bigg\\uparrow\\raise.5ex\\rlap{\\scriptstyle#1}}\n\n% left mapsto arrow\n\n\\newcommand{\\mapsfrom}{\\leftarrow\\!\\shortmid}\n\\newcommand{\\longmapsfrom}{\\longleftarrow\\!\\shortmid}\n\n\n\n\\newcommand{\\Sha}{\u0428}\n\n\n\\newcommand\\lq[2]{{_{\\Large #2}}\\big\\backslash{^{\\Large #1}}}\n\\newcommand\\rq[2]{{^{\\Large #1}} \\big/ {_{\\Large #2}}}\n\n\n\\renewcommand{\\emptyset}{\\varnothing}");
+            return MathJax.startup.defaultPageReady();
+          }
+        }
+      };
+    </script>
+    <script defer src="/wiki/math.js"></script>
+
+    
+    <script id="graph" type="application/json">[{"id": "igBwdhoIItlI1lEcK6vZQQ", "parents": [], "status": "", "title": "$3$-regular tree does not quasiisometrically embed in $\\R^{d}$"}, {"id": "B9FMKDb4ra3AqNlXax9Zt5", "parents": [], "status": "", "title": "A sequence of pointwise convergent functions on a set"}, {"id": "TsSHWiAWEkBaOrxGWh7JUU", "parents": [{"id": "B9FMKDb4ra3AqNlXax9Zt5", "title": "A sequence of pointwise convergent functions on a set"}], "status": "", "title": "A sequence of pointwise convergent measurable functions"}, {"id": "BeRB1r3MNXRZ03EUSLAPO0", "parents": [], "status": "\u26a0\ufe0f", "title": "Amenable normal subgroups of discrete subgroups and conformal density at infinity"}, {"id": "tGwr4Br4Bbt8EGV4x4Qay8", "parents": [], "status": "", "title": "Conformal density at infinity"}, {"id": "4TpHFcU8ZJcn0MUEqGhZvn", "parents": [], "status": "", "title": "Covering space of a topological space"}, {"id": "B6b0X8MYjitY6t3lUeOBnj", "parents": [], "status": "", "title": "Exponential growth rate of a Gromov hyperbolic group"}, {"id": "f4u7pQCVAOImwpaXi6ZO9s", "parents": [{"id": "h4aWFkELzP82TujXBN04uF", "title": "Fixed point of a continuous endomorphism on the compact ball"}], "status": "", "title": "Fixed point of a continuous endomorphism on a compact convex set"}, {"id": "h4aWFkELzP82TujXBN04uF", "parents": [], "status": "", "title": "Fixed point of a continuous endomorphism on the compact ball"}, {"id": "IfOeV100vyFmUw2lafydY4", "parents": [], "status": "", "title": "Laplacian on compact hyperbolic surfaces"}, {"id": "2tbOvjKnV64PZNPNj9y1WP", "parents": [], "status": "", "title": "Local homeomorphisms between topological spaces"}, {"id": "SjfvfK1FtUG1SHN2qXnkYA", "parents": [], "status": "", "title": "Operator norm of a self-adjoint endomorphism is the angular displacement"}, {"id": "UQTsKFViPaWa0Y2JGHF4Lx", "parents": [], "status": "\ud83e\udeb4", "title": "Proper maps between topological spaces"}, {"id": "RTsn4RiKSeMAmg2URBixLH", "parents": [], "status": "", "title": "Rational approximation of holomorphic functions"}, {"id": "Zu6v90wYn1iZnkauvbX8ue", "parents": [], "status": "", "title": "Space of monotone sequences in $\\N$"}, {"id": "3hMTvYl3wUXOaIG1woY9K2", "parents": [], "status": "", "title": "Spectral theorem for compact operators on a Hilbert space"}, {"id": "thZcyzml4BakN8qG5CFQqE", "parents": [], "status": "\u26a0\ufe0f", "title": "Spectrum of the Laplacian on a compact Riemann manifold possibly with boundary"}, {"id": "ktnzEOjcpDjrWyFadv1ufz", "parents": [{"id": "IfOeV100vyFmUw2lafydY4", "title": "Laplacian on compact hyperbolic surfaces"}], "status": "", "title": "Trace of the Laplacian on a compact hyperbolic surface"}, {"id": "u4nLTsU4Z6KY6v3390rJva", "parents": [], "status": "", "title": "Visual metrics at the boundary at infinity of CAT(0) Riemannian manifolds"}, {"id": "cvq5Fz2jsXyen5CUm4VcJG", "parents": [{"id": "4TpHFcU8ZJcn0MUEqGhZvn", "title": "Covering space of a topological space"}, {"id": "2tbOvjKnV64PZNPNj9y1WP", "title": "Local homeomorphisms between topological spaces"}], "status": "", "title": "When is a local homeomorphism between topological spaces a covering map?"}, {"id": "WUDIIg2edR7Myi7oodnZya", "parents": [], "status": "", "title": "Yamamoto\u0027s Schottky group"}]</script>
+    <script src="/wiki/stack.js"></script>
+  </body>
+</html>
