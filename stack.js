@@ -8,7 +8,7 @@ const nodes = new Map(graph.map((n) => [n.id, n]));
 const nav = $("#parent-graph"),
   search = $("#note-search"),
   stack = $("#stack");
-const mobile = matchMedia("(max-width:740px)");
+const mobile = matchMedia("(max-width:800px)");
 const panels = () => [...stack.children];
 const idOf = (p) => p.dataset.id;
 const titleOf = (p) =>
@@ -145,6 +145,7 @@ function drawGraph() {
   });
 }
 new ResizeObserver(drawGraph).observe(map);
+document.fonts.ready.then(drawGraph);
 function highlight(id) {
   for (const path of curves)
     path.classList.toggle(

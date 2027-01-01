@@ -1,0 +1,1362 @@
+<!doctype html>
+<html lang="en" data-base="/wiki/">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Schottky groups · ℝ²</title>
+    <link rel="stylesheet" href="/wiki/style.css">
+
+    
+    <style>
+      :root {
+        --reading-size: 18px;
+        --leading: 1.65;
+        --measure: none;
+      }
+    </style>
+  </head>
+
+  <body data-font="sans" data-paper="auto">
+    
+    <aside id="rail">
+      <header>
+        <a href="/wiki/" class="brand">ℝ²</a>
+        <a href="/wiki/">Math wiki</a>
+        <button id="hide" title="Hide graph" aria-label="Hide graph">
+          <svg><use href="#sidebar"/></svg>
+        </button>
+      </header>
+
+      
+
+      <label class="search">
+        <svg><use href="#search"/></svg>
+        <input id="note-search" type="search" placeholder="Search notes" aria-label="Search notes">
+        <kbd>/</kbd>
+      </label>
+
+      <div class="key">
+        <a href="/wiki/">All 33 notes</a>
+      </div>
+
+      
+      <nav id="parent-graph" aria-label="Parent graph"></nav>
+      <div
+        id="resize"
+        role="separator"
+        aria-label="Resize graph"
+        aria-orientation="vertical"
+        tabindex="0"
+      ></div>
+    </aside>
+
+    
+    <div id="workspace">
+      <div id="trail">
+        <button id="toggle" title="Show graph" aria-label="Show graph">
+          <svg><use href="#sidebar"/></svg>
+        </button>
+      </div>
+
+      <div id="stack" data-pane-width="auto">
+        
+          <section class="panel" data-id="Jb2vstdtIdjKy0VlxO2M2S">
+            
+            <button class="spine" title="Schottky groups">
+              <svg><use href="#file"/></svg>
+              <span>Schottky groups</span>
+            </button>
+
+            <div class="bar">
+              <button class="prev" title="Back" aria-label="Back">
+                <svg><use href="#back"/></svg>
+              </button>
+              <button class="forward" title="Forward" aria-label="Forward">
+                <svg><use href="#back"/></svg>
+              </button>
+              <button class="expand" title="Full width" aria-label="Full width">
+                <svg><use href="#expand"/></svg>
+              </button>
+              <button class="close" aria-label="Close note" title="Close note">×</button>
+            </div>
+
+            
+            <main class="">
+              <h1>Schottky groups</h1>
+
+              
+
+              <article>
+                <div class="callout" data-kind="definition"><div class="callout-title"><span class="kind"><span>Definition.</span></span><span class="caption">Fuchsian classical Schottky groups</span></div><div class="callout-body"><p>Let $L_{1},\dots L_{m}, L_{1}^{\prime},\dots,L_{m}^{\prime}$ be $2m$ pairwise nonintersecting geodesic lines in $\R\pmb{H}^{2}$, $P_{k}$ be the convex polyhedron with two sides $L_{k}, L^{\prime}_{k}$ and $$P:= \bigcap_{k=1}^{m} P_{k}$$ be the convex polyhedron with these $2m$ sides.</p>
+<div class="dv-drawing"><iframe title="Disjoint geodesics" sandbox="allow-scripts" style="max-height:470px;min-height:0px" srcdoc="&lt;!doctype html&gt;
+&lt;meta charset=&quot;utf-8&quot; /&gt;
+&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,initial-scale=1&quot; /&gt;
+&lt;title&gt;Disjoint geodesics in the Poincaré disk&lt;/title&gt;
+&lt;!-- Edit the graph defaults here. The colour palette follows below.
+     The controls are in &lt;aside&gt;. The geometry starts at geodesicArc(). --&gt;
+&lt;meta http-equiv=&quot;Content-Security-Policy&quot; content=&quot;default-src &#x27;none&#x27;; script-src &#x27;unsafe-inline&#x27;; style-src &#x27;unsafe-inline&#x27;; img-src data:&quot;&gt;&lt;meta name=&quot;graph-settings&quot; content=&quot;%7B%22N%22%3A%222k%22%2C%22k%22%3A3%2C%22size%22%3A470%2C%22rotation%22%3A0%2C%22fill%22%3A%22%23ffde17%22%2C%22sides%22%3A%22%23000000%22%2C%22shading%22%3A100%2C%22lineWidth%22%3A2.5%2C%22points%22%3Atrue%2C%22labels%22%3Afalse%2C%22grid%22%3Afalse%2C%22sidebar%22%3Afalse%2C%22positions%22%3A%5B0.46790659009654334%2C0.7853981633974483%2C1.2403202524491936%2C2.3041944901923443%2C2.356194490192345%2C2.8797932657906435%2C2.9317932657906436%2C3.926990816987241%2C4.0030085261813735%2C4.828561254198885%2C6.082230298392918%2C0.20979938779914953%5D%7D&quot;&gt;&lt;style&gt;.size-row { display: none !important }&lt;/style&gt;
+&lt;script&gt;
+  // Each Obsidian embed supplies its own values. The standalone page uses defaults.
+  const encoded = document.querySelector(&#x27;meta[name=&quot;graph-settings&quot;]&#x27;)?.content;
+  const graph = encoded ? JSON.parse(decodeURIComponent(encoded)) : {};
+  const settings = {
+    initialK: graph.k ?? 2,
+    formula: String(graph.N ?? &quot;2k&quot;),
+    maxGeodesics: 32,
+    maxK: 32,
+    rotationDegrees: graph.rotation ?? 0,
+    shadingPercent: graph.shading ?? 100,
+    lineWidth: graph.lineWidth ?? 2.5, // pixels
+    pointRadius: 0.025, // unit disk coordinates
+    minGap: 0.052, // radians
+    showPoints: graph.points ?? true,
+    showLabels: graph.labels ?? false,
+    showGrid: graph.grid ?? false,
+    countIntervalMs: 750,
+    rotationIntervalMs: 45,
+  };
+&lt;/script&gt;
+&lt;style&gt;
+  :root {
+    --font:
+      LMSans10, LMSans12, LMRoman9, LMRoman10, LMRoman8, LMSans17, &quot;Latin Modern Sans 10&quot;, C059,
+      system-ui, sans-serif;
+    --paper: white;
+    --ink: #1c1d1a;
+    --muted: #61635e;
+    --line: #e0e1db;
+    --soft: #f0f1eb;
+    --accent: #ffde17;
+    --grid: #e8e8e6;
+  }
+  * {
+    box-sizing: border-box;
+  }
+  body {
+    margin: 0;
+    background: white;
+    color: var(--ink);
+    font: 16px/1.25 var(--font);
+    display: grid;
+    grid-template-columns: clamp(254px, 30vw, 304px) minmax(0, 1fr);
+    height: 100dvh;
+  }
+  aside {
+    background: #fafaf7;
+    overflow: auto;
+    border-right: 1px solid var(--line);
+    scrollbar-width: thin;
+    scrollbar-color: #cdcec7 transparent;
+    min-width: 0;
+    overscroll-behavior: contain;
+  }
+  header,
+  .line,
+  .row,
+  .tabs,
+  .formula,
+  .limits,
+  footer,
+  header span {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  header,
+  .line,
+  .row,
+  .limits,
+  footer {
+    justify-content: space-between;
+  }
+  header {
+    padding: 13px 17px 8px;
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: -0.025em;
+  }
+  header span:before {
+    content: &quot;&quot;;
+    width: 25px;
+    height: 25px;
+    background: center/contain no-repeat
+      url(&quot;data:image/svg+xml,%3Csvg xmlns=&#x27;http://www.w3.org/2000/svg&#x27; viewBox=&#x27;0 0 30 30&#x27;%3E%3Ccircle cx=&#x27;15&#x27; cy=&#x27;15&#x27; r=&#x27;13.5&#x27; fill=&#x27;white&#x27; stroke=&#x27;%231c1d1a&#x27; stroke-width=&#x27;1.6&#x27;/%3E%3Cpath d=&#x27;M5.45 5.45Q15 15 24.55 5.45Q15 15 24.55 24.55Q15 15 5.45 24.55Q15 15 5.45 5.45Z&#x27; fill=&#x27;%23ffde17&#x27; stroke=&#x27;%231c1d1a&#x27; stroke-width=&#x27;1.5&#x27;/%3E%3C/svg%3E&quot;);
+  }
+  section,
+  aside &gt; footer {
+    padding: 9px 17px;
+    min-width: 0;
+    border-top: 1px solid var(--line);
+  }
+  .size-row {
+    border: 0;
+    padding-top: 4px;
+  }
+  button,
+  input,
+  select {
+    font: inherit;
+    color: inherit;
+    cursor: pointer;
+    accent-color: #20221f;
+  }
+  button,
+  select,
+  .formula {
+    border: 1px solid #d5d6cf;
+    border-radius: 8px;
+    background: white;
+    padding: 6px 10px;
+    box-shadow: 0 1px 2px #17191408;
+  }
+  button {
+    font-size: 14px;
+    white-space: nowrap;
+  }
+  button:hover,
+  select:hover {
+    border-color: #85867d;
+  }
+  button:focus-visible,
+  select:focus-visible,
+  input:focus-visible,
+  .formula:focus-within {
+    outline: 2px solid #b48c00;
+    outline-offset: 2px;
+  }
+  button:disabled,
+  input:disabled {
+    opacity: 0.5;
+  }
+  #reset {
+    border: none;
+    box-shadow: none;
+    background: none;
+    font-weight: 400;
+    color: var(--muted);
+    padding: 5px 0;
+  }
+  #reset:hover {
+    color: black;
+    text-decoration: underline;
+  }
+  #reset:before {
+    content: &quot;↺&quot;;
+    margin-right: 4px;
+  }
+  .line,
+  .row {
+    min-height: 24px;
+    font-size: 15px;
+  }
+  .line output,
+  .row &gt; output,
+  #k {
+    background: var(--soft);
+    font-size: 14px;
+    font-variant-numeric: tabular-nums;
+    padding: 3px 8px;
+    border-radius: 6px;
+    line-height: 1.2;
+  }
+  .line label,
+  .row label {
+    margin-right: auto;
+  }
+  #k {
+    border: 1px solid var(--line);
+    background: white;
+    font-size: 16px;
+    width: 60px;
+  }
+  input[type=&quot;range&quot;] {
+    width: 100%;
+    margin: 5px 0 0;
+    height: 17px;
+    display: block;
+    appearance: none;
+    background: transparent;
+    --track: var(--ink);
+  }
+  input[type=&quot;range&quot;]::-webkit-slider-runnable-track {
+    height: 4px;
+    border-radius: 6px;
+    background: linear-gradient(
+      to right,
+      var(--track) var(--progress, 0%),
+      #dcded7 var(--progress, 0%)
+    );
+  }
+  input[type=&quot;range&quot;]::-webkit-slider-thumb {
+    appearance: none;
+    width: 14px;
+    height: 14px;
+    background: white;
+    border: 2px solid var(--track);
+    border-radius: 50%;
+    margin-top: -5px;
+    box-shadow: 0 1px 3px #0002;
+  }
+  input[type=&quot;range&quot;]:active::-webkit-slider-thumb {
+    background: var(--accent);
+  }
+  #p {
+    --track: #1856ad;
+  }
+  #q {
+    --track: #b03927;
+  }
+  small,
+  .limits,
+  footer {
+    font-size: 13px;
+    color: var(--muted);
+  }
+  small {
+    display: block;
+    margin-top: 6px;
+    line-height: 1.35;
+  }
+  #play,
+  #spin,
+  #next,
+  #back {
+    padding: 0;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    font-size: 15px;
+  }
+  #play,
+  #spin {
+    font-size: 11px;
+    background: #22231f;
+    color: white;
+    border-color: #22231f;
+  }
+  #play:hover,
+  #spin:hover {
+    background: #494b45;
+  }
+  .formula {
+    font-size: 20px;
+    padding: 7px 11px;
+  }
+  #rule {
+    min-width: 0;
+    flex: 1;
+    padding: 0;
+    border: none;
+    cursor: text;
+    outline: none;
+  }
+  #result {
+    background: var(--accent);
+    border-radius: 5px;
+    white-space: nowrap;
+    font-size: 17px;
+    padding: 2px 8px;
+  }
+  #error {
+    color: #a32713;
+    font-size: 14px;
+  }
+  #even {
+    width: 100%;
+    padding: 8px;
+    font-size: 15px;
+  }
+  select {
+    width: 100%;
+    font-size: 15px;
+    margin: 0;
+  }
+  .tabs {
+    padding: 3px;
+    background: #eaece5;
+    border-radius: 9px;
+    gap: 3px;
+    margin: 9px 0;
+  }
+  .tabs button {
+    border-color: transparent;
+    box-shadow: none;
+    flex: 1;
+    background: transparent;
+    font-size: 16px;
+    padding: 4px 6px;
+    border-radius: 6px;
+  }
+  .tabs button[aria-pressed=&quot;true&quot;] {
+    background: var(--accent);
+    box-shadow: 0 1px 3px #0002;
+  }
+  #mapping {
+    font-size: 16px;
+    text-align: center;
+  }
+  #length {
+    font-size: 14px;
+    margin-top: 5px;
+  }
+  .row + .row,
+  input + .row {
+    margin-top: 6px;
+  }
+  .options {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px 5px;
+  }
+  .compact {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+  label:has(input[type=&quot;checkbox&quot;]) {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    cursor: pointer;
+    font-size: 14px;
+  }
+  input[type=&quot;checkbox&quot;] {
+    margin: 0;
+    appearance: none;
+    width: 24px;
+    height: 14px;
+    border-radius: 12px;
+    background: #c7cac1;
+    padding: 2px;
+    flex: none;
+  }
+  input[type=&quot;checkbox&quot;]:before {
+    display: block;
+    content: &quot;&quot;;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: white;
+    box-shadow: 0 1px 2px #0002;
+  }
+  input[type=&quot;checkbox&quot;]:checked {
+    background: #232420;
+  }
+  input[type=&quot;checkbox&quot;]:checked:before {
+    transform: translateX(10px);
+    background: var(--accent);
+  }
+  footer ~ label {
+    margin-top: 6px;
+  }
+  .key {
+    font-size: 13px;
+    color: var(--muted);
+    line-height: 1.5;
+  }
+  .key span {
+    display: inline-block;
+    width: 20px;
+    margin-right: 8px;
+    vertical-align: middle;
+    border-top: 2px solid #707070;
+  }
+  .key .dashed {
+    border-top-style: dashed;
+  }
+  .key .blue {
+    border-color: #165fae;
+  }
+  main {
+    position: relative;
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+    min-width: 0;
+    min-height: 0;
+    container-type: size;
+  }
+  svg {
+    width: min(100cqw, 100cqh);
+    height: min(100cqw, 100cqh);
+    touch-action: none;
+    user-select: none;
+  }
+  svg text {
+    pointer-events: none;
+    paint-order: stroke;
+    stroke: white;
+    stroke-width: 0.011;
+    stroke-linejoin: round;
+    font-weight: 600;
+  }
+  circle {
+    cursor: grab;
+  }
+  svg:active {
+    cursor: grabbing;
+  }
+  #fold {
+    position: absolute;
+    left: 8px;
+    top: 8px;
+    font-size: 18px;
+    line-height: 1;
+    padding: 4px 9px;
+  }
+  #legend {
+    position: absolute;
+    bottom: 3px;
+    text-align: center;
+    font-size: 13px;
+    color: #454545;
+    pointer-events: none;
+  }
+  @media (max-width: 690px) {
+    body {
+      grid-template-columns: 100%;
+      grid-template-rows: minmax(0, 1fr) min(43dvh, 300px);
+    }
+    main {
+      grid-row: 1;
+    }
+    aside {
+      border-right: none;
+      border-top: 1px solid var(--line);
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      align-content: start;
+    }
+    header,
+    section,
+    aside &gt; footer {
+      padding: 9px 12px;
+    }
+    header {
+      font-size: 17px;
+      letter-spacing: 0;
+    }
+    header span:before {
+      width: 19px;
+      height: 19px;
+    }
+    .size-row {
+      padding: 7px 12px;
+    }
+    #legend {
+      display: none;
+    }
+    .line,
+    .row {
+      gap: 4px;
+      font-size: 14px;
+    }
+    .options {
+      grid-column: 1/-1;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 14px;
+    }
+    .key,
+    aside &gt; footer {
+      grid-column: 1/-1;
+    }
+    .formula {
+      font-size: 17px;
+      gap: 3px;
+      padding: 6px;
+    }
+    #result {
+      font-size: 15px;
+    }
+  }
+  @media (max-width: 450px) {
+    header {
+      grid-column: 1/-1;
+      padding: 6px 12px;
+    }
+    .size-row {
+      grid-column: 1/-1;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding-top: 0;
+    }
+    .size-row .line {
+      flex: none;
+    }
+    .size-row input {
+      margin: 0;
+    }
+    .row:has(#back) {
+      flex-wrap: wrap;
+    }
+    .row:has(#back) label {
+      width: 100%;
+    }
+  }
+  @media (max-width: 345px) {
+    aside {
+      grid-template-columns: 1fr;
+    }
+  }
+  body.closed {
+    grid-template-columns: 100%;
+    grid-template-rows: 100%;
+  }
+  body.closed aside {
+    display: none;
+  }
+&lt;/style&gt;
+&lt;aside&gt;
+  &lt;header&gt;
+    &lt;span&gt;Geodesics&lt;/span&gt;
+    &lt;button id=&quot;reset&quot;&gt;Reset&lt;/button&gt;
+  &lt;/header&gt;
+  &lt;section class=&quot;size-row&quot;&gt;
+    &lt;div class=&quot;line&quot;&gt;
+      &lt;label for=&quot;size-slider&quot;&gt;Size&lt;/label&gt;
+      &lt;output id=&quot;size-value&quot; for=&quot;size-slider&quot;&gt;&lt;/output&gt;
+    &lt;/div&gt;
+    &lt;input
+      type=&quot;range&quot;
+      id=&quot;size-slider&quot;
+      min=&quot;200&quot;
+      max=&quot;1200&quot;
+      step=&quot;10&quot;
+      aria-label=&quot;Figure size in pixels&quot;
+    /&gt;
+  &lt;/section&gt;
+  &lt;section&gt;
+    &lt;label class=&quot;formula&quot;&gt;
+      N =
+      &lt;input
+        id=&quot;rule&quot;
+        aria-label=&quot;Formula for N&quot;
+        spellcheck=&quot;false&quot;
+        maxlength=&quot;80&quot;
+        autocomplete=&quot;off&quot;
+      /&gt;
+      &lt;span id=&quot;result&quot;&gt;
+        =
+        &lt;output id=&quot;total&quot;&gt;&lt;/output&gt;
+      &lt;/span&gt;
+    &lt;/label&gt;
+    &lt;div id=&quot;error&quot; role=&quot;status&quot;&gt;&lt;/div&gt;
+    &lt;small id=&quot;points&quot;&gt;&lt;/small&gt;
+  &lt;/section&gt;
+  &lt;section&gt;
+    &lt;div class=&quot;line&quot;&gt;
+      &lt;label&gt;
+        k =
+        &lt;input type=&quot;number&quot; id=&quot;k&quot; min=&quot;1&quot; step=&quot;1&quot; /&gt;
+      &lt;/label&gt;
+      &lt;button class=&quot;play&quot; id=&quot;play&quot; aria-label=&quot;Animate k&quot;&gt;▶&lt;/button&gt;
+    &lt;/div&gt;
+    &lt;input type=&quot;range&quot; id=&quot;count&quot; min=&quot;1&quot; step=&quot;1&quot; aria-label=&quot;Integer k&quot; /&gt;
+    &lt;div class=&quot;limits&quot;&gt;
+      &lt;span id=&quot;lower&quot;&gt;&lt;/span&gt;
+      &lt;span id=&quot;upper&quot;&gt;&lt;/span&gt;
+    &lt;/div&gt;
+  &lt;/section&gt;
+  &lt;section&gt;
+    &lt;div class=&quot;line&quot;&gt;
+      &lt;label for=&quot;rot&quot;&gt;Rotation&lt;/label&gt;
+      &lt;output&gt;
+        &lt;span id=&quot;angle&quot;&gt;&lt;/span&gt;
+        °
+      &lt;/output&gt;
+      &lt;button class=&quot;play&quot; id=&quot;spin&quot; aria-label=&quot;Animate rotation&quot;&gt;▶&lt;/button&gt;
+    &lt;/div&gt;
+    &lt;input type=&quot;range&quot; id=&quot;rot&quot; min=&quot;-180&quot; max=&quot;180&quot; aria-label=&quot;Rotation&quot; /&gt;
+  &lt;/section&gt;
+  &lt;section&gt;
+    &lt;div class=&quot;line&quot;&gt;
+      &lt;label for=&quot;fill&quot;&gt;Shading&lt;/label&gt;
+      &lt;output id=&quot;opacity&quot;&gt;&lt;/output&gt;
+    &lt;/div&gt;
+    &lt;input type=&quot;range&quot; id=&quot;fill&quot; min=&quot;0&quot; max=&quot;100&quot; /&gt;
+  &lt;/section&gt;
+  &lt;section&gt;
+    &lt;div class=&quot;line&quot;&gt;
+      &lt;label for=&quot;width&quot;&gt;Line width&lt;/label&gt;
+      &lt;output id=&quot;weight&quot;&gt;&lt;/output&gt;
+    &lt;/div&gt;
+    &lt;input type=&quot;range&quot; id=&quot;width&quot; min=&quot;1&quot; max=&quot;6&quot; step=&quot;.5&quot; /&gt;
+  &lt;/section&gt;
+  &lt;section class=&quot;options compact&quot;&gt;
+    &lt;label&gt;
+      &lt;input id=&quot;dots&quot; type=&quot;checkbox&quot; /&gt;
+      Points
+    &lt;/label&gt;
+    &lt;label&gt;
+      &lt;input id=&quot;labels&quot; type=&quot;checkbox&quot; /&gt;
+      Labels
+    &lt;/label&gt;
+    &lt;label&gt;
+      &lt;input id=&quot;grid&quot; type=&quot;checkbox&quot; /&gt;
+      Grid
+    &lt;/label&gt;
+  &lt;/section&gt;
+  &lt;footer&gt;&lt;button id=&quot;even&quot;&gt;Space evenly&lt;/button&gt;&lt;/footer&gt;
+&lt;/aside&gt;
+&lt;main&gt;
+  &lt;svg viewBox=&quot;-1.12 -1.12 2.24 2.24&quot; aria-label=&quot;Poincaré disk with draggable endpoints&quot;&gt;&lt;/svg&gt;
+  &lt;button id=&quot;fold&quot; aria-label=&quot;Toggle controls&quot; aria-expanded=&quot;true&quot;&gt;«&lt;/button&gt;
+&lt;/main&gt;
+&lt;script&gt;
+  // Angles are measured counterclockwise in radians. Consecutive pairs
+  // (0, 1), (2, 3), ... are the two ends of each geodesic.
+  const { PI, cos, sin, atan2, hypot, tan, min, max } = Math;
+  const fullTurn = 2 * PI;
+  const control = (id) =&gt; document.getElementById(id);
+  const disk = document.querySelector(&quot;svg&quot;);
+  const slider = control(&quot;count&quot;);
+  const layouts = new Map();
+  let angles = [];
+  let drag = null;
+  let evenlySpaced = true;
+  let spinTimer, countTimer;
+  let direction = 1;
+
+  function wrap(angle) {
+    return ((angle % fullTurn) + fullTurn) % fullTurn;
+  }
+
+  function rotation() {
+    return (Number(control(&quot;rot&quot;).value) * PI) / 180;
+  }
+
+  // Parse only arithmetic. The formula is never executed as JavaScript.
+  function parseFormula(text) {
+    const source = text
+      .toLowerCase()
+      .replace(/\s/g, &quot;&quot;)
+      .replace(/^n=/, &quot;&quot;)
+      .replace(/[×·]/g, &quot;*&quot;)
+      .replace(/÷/g, &quot;/&quot;)
+      .replace(/−/g, &quot;-&quot;)
+      .replace(/²/g, &quot;^2&quot;);
+    let pos = 0;
+    function take(symbol) {
+      if (source[pos] !== symbol) return false;
+      pos++;
+      return true;
+    }
+    function atom() {
+      if (take(&quot;k&quot;)) return (k) =&gt; k;
+      if (take(&quot;(&quot;)) {
+        const inner = sum();
+        if (!take(&quot;)&quot;)) throw Error(&quot;Close the parenthesis.&quot;);
+        return inner;
+      }
+      const number = source.slice(pos).match(/^(?:\d+\.?\d*|\.\d+)/);
+      if (!number) throw Error(&quot;Enter a number or a formula such as 2k + 1.&quot;);
+      pos += number[0].length;
+      return () =&gt; Number(number[0]);
+    }
+    function power() {
+      if (take(&quot;-&quot;)) {
+        const term = power();
+        return (k) =&gt; -term(k);
+      }
+      if (take(&quot;+&quot;)) return power();
+      const base = atom();
+      if (!take(&quot;^&quot;)) return base;
+      const exponent = power();
+      return (k) =&gt; base(k) ** exponent(k);
+    }
+    function product() {
+      let value = power();
+      while (pos &lt; source.length) {
+        const divide = take(&quot;/&quot;);
+        if (!divide &amp;&amp; !take(&quot;*&quot;) &amp;&amp; source[pos] !== &quot;k&quot; &amp;&amp; source[pos] !== &quot;(&quot;) break;
+        const left = value,
+          right = power();
+        value = divide ? (k) =&gt; left(k) / right(k) : (k) =&gt; left(k) * right(k);
+      }
+      return value;
+    }
+    function sum() {
+      let value = product();
+      while (source[pos] === &quot;+&quot; || source[pos] === &quot;-&quot;) {
+        const sign = source[pos++] === &quot;+&quot; ? 1 : -1;
+        const left = value,
+          right = product();
+        value = (k) =&gt; left(k) + sign * right(k);
+      }
+      return value;
+    }
+    const formula = sum();
+    if (pos !== source.length) throw Error(&quot;Use numbers, k, parentheses and + − × / ^.&quot;);
+    return formula;
+  }
+
+  // The slider visits only integer k for which N is a valid count.
+  let choices = [];
+  let acceptedFormula = &quot;&quot;;
+  function endpointCount() {
+    return 2 * choices[Number(slider.value) - 1].count;
+  }
+  function chooseK(target) {
+    let best = 0;
+    choices.forEach(({ k }, index) =&gt; {
+      if (Math.abs(k - target) &lt; Math.abs(choices[best].k - target)) best = index;
+    });
+    slider.value = best + 1;
+    resize();
+  }
+  function applyFormula(target) {
+    stopCount();
+    const field = control(&quot;rule&quot;);
+    try {
+      const expression = field.value.trim().replace(/^n\s*=\s*/i, &quot;&quot;);
+      const evaluate = parseFormula(expression);
+      const valid = [];
+      for (let k = 1; k &lt;= settings.maxK; k++) {
+        const count = evaluate(k);
+        if (Number.isInteger(count) &amp;&amp; count &gt;= 1 &amp;&amp; count &lt;= settings.maxGeodesics)
+          valid.push({ k, count });
+      }
+      if (!valid.length)
+        throw Error(&quot;N must be an integer from 1 to &quot; + settings.maxGeodesics + &quot;.&quot;);
+      acceptedFormula = expression;
+      choices = valid;
+      field.value = expression;
+      control(&quot;error&quot;).textContent = &quot;&quot;;
+      slider.max = choices.length;
+      control(&quot;k&quot;).min = control(&quot;lower&quot;).textContent = choices[0].k;
+      control(&quot;k&quot;).max = control(&quot;upper&quot;).textContent = choices.at(-1).k;
+      const fixed = choices.every((item) =&gt; item.count === choices[0].count);
+      slider.disabled = control(&quot;play&quot;).disabled = control(&quot;k&quot;).disabled = fixed;
+      chooseK(target);
+    } catch (error) {
+      control(&quot;error&quot;).textContent = error.message + &quot; Keeping N = &quot; + angles.length / 2 + &quot;.&quot;;
+    }
+  }
+  // SVG measures y downwards. Only the drawing coordinates need this sign change.
+  function boundaryPoint(angle) {
+    return [cos(angle), -sin(angle)];
+  }
+
+  function geodesicArc(start, end) {
+    const turn = wrap(end - start);
+    const halfAngle = min(turn, fullTurn - turn) / 2;
+    // The radius of the orthogonal circle is tan(halfAngle).
+    // Near antipodal endpoints its arc is indistinguishable from a diameter.
+    const radius = tan(halfAngle);
+    const target = boundaryPoint(end);
+    if (radius &gt; 1e6) return &quot;L &quot; + target;
+    const sweep = turn &gt; PI ? 0 : 1;
+    return [&quot;A&quot;, radius, radius, 0, 0, sweep, target].join(&quot; &quot;);
+  }
+
+  function idealBoundaryArc(start, end) {
+    const largeArc = wrap(end - start) &gt; PI ? 1 : 0;
+    return [&quot;A&quot;, 1, 1, 0, largeArc, 0, boundaryPoint(end)].join(&quot; &quot;);
+  }
+
+  // Build SVG elements directly so that each attribute can be edited separately.
+  function svgElement(tag, attributes) {
+    const element = document.createElementNS(&quot;http://www.w3.org/2000/svg&quot;, tag);
+    for (const [name, value] of Object.entries(attributes)) element.setAttribute(name, value);
+    return element;
+  }
+
+  function drawGrid() {
+    for (let index = -5; index &lt;= 5; index++) {
+      const offset = index / 5;
+      disk.append(
+        svgElement(&quot;path&quot;, {
+          d: [&quot;M&quot;, -1.12, offset, &quot;h&quot;, 2.24, &quot;M&quot;, offset, -1.12, &quot;v&quot;, 2.24].join(&quot; &quot;),
+          stroke: index === 0 ? &quot;var(--line)&quot; : &quot;var(--grid)&quot;,
+          &quot;stroke-width&quot;: 0.004,
+        }),
+      );
+    }
+  }
+
+  // Keep the SVG nodes alive while dragging. A pointer move changes one
+  // handle, one geodesic and the shaded boundary.
+  const handles = [];
+  const labels = [];
+  const paths = [];
+  let region;
+  let boundary;
+  function drawEndpoint(angle, index, color) {
+    const [x, y] = boundaryPoint(angle);
+    if (control(&quot;labels&quot;).checked) {
+      const label = svgElement(&quot;text&quot;, {
+        x: 1.065 * x,
+        y: 1.065 * y,
+        &quot;text-anchor&quot;: &quot;middle&quot;,
+        &quot;dominant-baseline&quot;: &quot;central&quot;,
+        fill: &quot;currentColor&quot;,
+        &quot;font-family&quot;: &quot;inherit&quot;,
+        &quot;font-size&quot;: min(0.065, 2.8 / angles.length),
+      });
+      label.textContent = index + 1;
+      labels[index] = label;
+      disk.append(label);
+    }
+    if (control(&quot;dots&quot;).checked) {
+      disk.append(
+        (handles[index] = svgElement(&quot;circle&quot;, {
+          cx: x,
+          cy: y,
+          r: min(settings.pointRadius, 1.15 / angles.length),
+          fill: color,
+        })),
+      );
+    }
+  }
+
+  function draw() {
+    updateTracks();
+    control(&quot;total&quot;).textContent = angles.length / 2;
+    control(&quot;points&quot;).textContent = angles.length + &quot; boundary points&quot;;
+    control(&quot;angle&quot;).textContent = control(&quot;rot&quot;).value;
+    control(&quot;opacity&quot;).textContent = control(&quot;fill&quot;).value + &quot;%&quot;;
+    control(&quot;weight&quot;).textContent = control(&quot;width&quot;).value + &quot; px&quot;;
+
+    handles.length = labels.length = paths.length = 0;
+    disk.replaceChildren();
+    if (control(&quot;grid&quot;).checked) drawGrid();
+
+    // Keep the rotation separate from the stored positions of the endpoints.
+    const displayed = angles.map((angle) =&gt; angle + rotation());
+    boundary = [&quot;M&quot;, boundaryPoint(displayed[0])];
+    const sides = [];
+    for (let index = 0; index &lt; displayed.length; index += 2) {
+      const start = displayed[index];
+      const end = displayed[index + 1];
+      const next = displayed[(index + 2) % displayed.length];
+      const arc = geodesicArc(start, end);
+      // The shaded region alternates between geodesics and arcs at infinity.
+      boundary.push(arc, idealBoundaryArc(end, next));
+      sides.push({ index, start, end, arc, color: graph.sides ?? &quot;#000&quot; });
+    }
+
+    disk.append(
+      (region = svgElement(&quot;path&quot;, {
+        d: boundary.join(&quot; &quot;) + &quot; Z&quot;,
+        fill: graph.fill ?? &quot;var(--accent)&quot;,
+        &quot;fill-opacity&quot;: Number(control(&quot;fill&quot;).value) / 100,
+        &quot;pointer-events&quot;: &quot;none&quot;,
+      })),
+    );
+    disk.append(
+      svgElement(&quot;circle&quot;, {
+        r: 1,
+        fill: &quot;none&quot;,
+        stroke: graph.sides ?? &quot;#000&quot;,
+        &quot;stroke-width&quot;: 0.007,
+        style: &quot;cursor:default&quot;,
+      }),
+    );
+    for (const side of sides) {
+      disk.append(
+        (paths[side.index] = svgElement(&quot;path&quot;, {
+          d: &quot;M &quot; + boundaryPoint(side.start) + &quot; &quot; + side.arc,
+          stroke: side.color,
+          &quot;vector-effect&quot;: &quot;non-scaling-stroke&quot;,
+          &quot;stroke-width&quot;: control(&quot;width&quot;).value,
+          fill: &quot;none&quot;,
+        })),
+      );
+    }
+    // Draw handles last so that they remain visible above every arc.
+    for (const side of sides) {
+      drawEndpoint(side.start, side.index, side.color);
+      drawEndpoint(side.end, side.index + 1, side.color);
+    }
+  }
+
+  function moveEndpoint(index) {
+    const phi = rotation();
+    const start = index - (index % 2);
+    const first = angles[start] + phi;
+    const second = angles[start + 1] + phi;
+    const arc = geodesicArc(first, second);
+    const [x, y] = boundaryPoint(angles[index] + phi);
+    handles[index]?.setAttribute(&quot;cx&quot;, x);
+    handles[index]?.setAttribute(&quot;cy&quot;, y);
+    labels[index]?.setAttribute(&quot;x&quot;, 1.065 * x);
+    labels[index]?.setAttribute(&quot;y&quot;, 1.065 * y);
+    paths[start].setAttribute(&quot;d&quot;, &quot;M &quot; + boundaryPoint(first) + &quot; &quot; + arc);
+
+    // Boundary entries follow the initial move in alternating pairs.
+    const count = angles.length;
+    const previous = (start + count - 2) % count;
+    boundary[1] = boundaryPoint(angles[0] + phi);
+    boundary[start + 2] = arc;
+    boundary[start + 3] = idealBoundaryArc(second, angles[(start + 2) % count] + phi);
+    if (count &gt; 2) {
+      boundary[previous + 3] = idealBoundaryArc(angles[previous + 1] + phi, first);
+    }
+    region.setAttribute(&quot;d&quot;, boundary.join(&quot; &quot;) + &quot; Z&quot;);
+  }
+
+  function spaceEvenly() {
+    layouts.clear();
+    drag = null;
+    evenlySpaced = true;
+    const count = endpointCount();
+    angles = Array.from({ length: count }, (_, index) =&gt; (fullTurn * (index + 0.5)) / count);
+    draw();
+  }
+
+  function insertGeodesic() {
+    // Only odd indices end a pair. Insert into a gap between two pairs
+    // so the existing geodesics retain both of their endpoints.
+    let largestGap = 0;
+    let after = 1;
+    for (let index = 1; index &lt; angles.length; index += 2) {
+      const next = angles[(index + 1) % angles.length];
+      const gap = wrap(next - angles[index]);
+      if (gap &gt; largestGap) {
+        after = index;
+        largestGap = gap;
+      }
+    }
+    const start = angles[after];
+    angles.splice(after + 1, 0, wrap(start + largestGap / 3), wrap(start + (2 * largestGap) / 3));
+  }
+
+  function resize() {
+    drag = null;
+    control(&quot;k&quot;).value = choices[Number(slider.value) - 1].k;
+    if (evenlySpaced) return spaceEvenly();
+
+    // Remember custom arrangements when the slider revisits an earlier count.
+    const count = endpointCount();
+    layouts.set(angles.length, angles.slice());
+    if (layouts.has(count)) {
+      angles = layouts.get(count).slice();
+    } else {
+      angles.length = min(count, angles.length);
+      while (angles.length &lt; count) insertGeodesic();
+    }
+    draw();
+  }
+
+  // Convert pointer coordinates to the unit disk, with positive y upwards.
+  function pointerPosition(event) {
+    const box = drag?.box ?? disk.getBoundingClientRect();
+    const view = disk.viewBox.baseVal;
+    const x = view.x + ((event.clientX - box.left) * view.width) / box.width;
+    const y = view.y + ((event.clientY - box.top) * view.height) / box.height;
+    return [x, -y];
+  }
+
+  function nearestEndpoint(x, y) {
+    let closest = -1;
+    let bestDistance = max(0.03, (disk.viewBox.baseVal.width * 18) / disk.clientWidth);
+    angles.forEach((angle, index) =&gt; {
+      const displayed = angle + rotation();
+      const distance = hypot(x - cos(displayed), y - sin(displayed));
+      if (distance &lt; bestDistance) {
+        bestDistance = distance;
+        closest = index;
+      }
+    });
+    return closest;
+  }
+
+  disk.onpointerdown = (event) =&gt; {
+    if (!control(&quot;dots&quot;).checked || drag || event.button !== 0) return;
+    const [x, y] = pointerPosition(event);
+    const index = nearestEndpoint(x, y);
+    if (index &lt; 0) return;
+    stopCount();
+    stopSpin();
+
+    // Preserving the cyclic order prevents two geodesics from crossing.
+    const count = angles.length;
+    const angle = angles[index];
+    const previous = angles[(index + count - 1) % count];
+    const next = angles[(index + 1) % count];
+    const leftGap = wrap(angle - previous);
+    const rightGap = wrap(next - angle);
+    const margin = min(settings.minGap, (leftGap + rightGap) / 4);
+    drag = {
+      original: angle,
+      box: disk.getBoundingClientRect(),
+      pointerId: event.pointerId,
+      index,
+      angle,
+      lastPointerAngle: atan2(y, x),
+      lower: angle - max(0, leftGap - margin),
+      upper: angle + max(0, rightGap - margin),
+    };
+    disk.setPointerCapture(event.pointerId);
+  };
+
+  disk.onpointermove = (event) =&gt; {
+    if (!drag || drag.pointerId !== event.pointerId) return;
+    const [x, y] = pointerPosition(event);
+    if (hypot(x, y) &lt; 0.01) return;
+    const pointerAngle = atan2(y, x);
+    // The shortest signed turn avoids a jump across the branch cut of atan2.
+    drag.angle += wrap(pointerAngle - drag.lastPointerAngle + PI) - PI;
+    drag.lastPointerAngle = pointerAngle;
+    layouts.clear();
+    evenlySpaced = false;
+    const next = wrap(max(drag.lower, min(drag.upper, drag.angle)));
+    if (angles[drag.index] === next) return;
+    angles[drag.index] = next;
+    moveEndpoint(drag.index);
+  };
+
+  // A keyboard save inside the iframe should also commit the current layout.
+  if (graph.id) {
+    window.addEventListener(&quot;keydown&quot;, (event) =&gt; {
+      if ((event.ctrlKey || event.metaKey) &amp;&amp; event.key.toLowerCase() === &quot;s&quot;) {
+        event.preventDefault();
+        window.parent.postMessage({ type: &quot;geodesics:flush&quot; }, &quot;*&quot;);
+      }
+    });
+  }
+
+  // Save only completed drags. Store angles relative to the note&#x27;s rotation.
+  function sendPositions(positions) {
+    if (!graph.id || window.parent === window) return;
+    window.parent.postMessage({ type: &quot;geodesics:save&quot;, positions }, &quot;*&quot;);
+  }
+
+  disk.onpointerup = (event) =&gt; {
+    if (drag?.pointerId !== event.pointerId) return;
+    if (angles[drag.index] !== drag.original) {
+      const offset = rotation() - (Number(settings.rotationDegrees) * PI) / 180;
+      sendPositions(offset === 0 ? angles.slice() : angles.map((angle) =&gt; wrap(angle + offset)));
+    }
+    drag = null;
+  };
+
+  disk.onlostpointercapture = (event) =&gt; {
+    if (drag?.pointerId === event.pointerId) drag = null;
+  };
+
+  // Preview continuously, then save once on release.
+  const sizeSlider = control(&quot;size-slider&quot;);
+  sizeSlider.value = graph.size ?? 600;
+  control(&quot;size-value&quot;).textContent = sizeSlider.value + &quot; px&quot;;
+  function changeSize(commit) {
+    const size = Number(sizeSlider.value);
+    control(&quot;size-value&quot;).textContent = size + &quot; px&quot;;
+    disk.style.maxWidth = disk.style.maxHeight = size + &quot;px&quot;;
+    if (graph.id &amp;&amp; window.parent !== window) {
+      window.parent.postMessage({ type: &quot;geodesics:size&quot;, size, commit }, &quot;*&quot;);
+    }
+  }
+  sizeSlider.oninput = () =&gt; changeSize(false);
+  sizeSlider.onchange = () =&gt; changeSize(true);
+
+  // Animation and control panel events.
+  function stopCount() {
+    clearInterval(countTimer);
+    countTimer = null;
+    control(&quot;play&quot;).textContent = &quot;▶&quot;;
+  }
+  function stopSpin() {
+    clearInterval(spinTimer);
+    spinTimer = null;
+    control(&quot;spin&quot;).textContent = &quot;▶&quot;;
+  }
+  control(&quot;play&quot;).onclick = () =&gt; {
+    if (countTimer) return stopCount();
+    control(&quot;play&quot;).textContent = &quot;Ⅱ&quot;;
+    countTimer = setInterval(() =&gt; {
+      if (+slider.value &gt;= +slider.max) direction = -1;
+      if (+slider.value &lt;= 1) direction = 1;
+      slider.value = +slider.value + direction;
+      resize();
+    }, settings.countIntervalMs);
+  };
+  control(&quot;spin&quot;).onclick = () =&gt; {
+    if (spinTimer) return stopSpin();
+    control(&quot;spin&quot;).textContent = &quot;Ⅱ&quot;;
+    spinTimer = setInterval(() =&gt; {
+      control(&quot;rot&quot;).value = +control(&quot;rot&quot;).value &gt;= 180 ? -179 : +control(&quot;rot&quot;).value + 1;
+      draw();
+    }, settings.rotationIntervalMs);
+  };
+  slider.oninput = () =&gt; {
+    stopCount();
+    resize();
+  };
+  control(&quot;rule&quot;).onfocus = stopCount;
+  control(&quot;rule&quot;).onchange = () =&gt; applyFormula(Number(control(&quot;k&quot;).value));
+  control(&quot;rule&quot;).onkeydown = (event) =&gt; {
+    if (event.key === &quot;Enter&quot;) event.target.blur();
+    if (event.key === &quot;Escape&quot;) {
+      event.target.value = acceptedFormula;
+      control(&quot;error&quot;).textContent = &quot;&quot;;
+      event.target.blur();
+    }
+  };
+  control(&quot;k&quot;).onchange = () =&gt; {
+    stopCount();
+    chooseK(Number(control(&quot;k&quot;).value));
+  };
+  control(&quot;k&quot;).onkeydown = (e) =&gt; {
+    if (e.key === &quot;Enter&quot;) e.target.blur();
+  };
+  control(&quot;rot&quot;).oninput = () =&gt; {
+    stopSpin();
+    draw();
+  };
+  for (const id of [&quot;fill&quot;, &quot;width&quot;, &quot;dots&quot;, &quot;labels&quot;, &quot;grid&quot;]) control(id).oninput = draw;
+  control(&quot;even&quot;).onclick = () =&gt; {
+    stopCount();
+    spaceEvenly();
+    sendPositions([]);
+  };
+
+  function restoreDefaults() {
+    stopCount();
+    stopSpin();
+    direction = 1;
+    control(&quot;rule&quot;).value = settings.formula;
+    control(&quot;rot&quot;).value = settings.rotationDegrees;
+    control(&quot;fill&quot;).value = settings.shadingPercent;
+    control(&quot;width&quot;).value = settings.lineWidth;
+    control(&quot;dots&quot;).checked = settings.showPoints;
+    control(&quot;labels&quot;).checked = settings.showLabels;
+    control(&quot;grid&quot;).checked = settings.showGrid;
+    evenlySpaced = true;
+    applyFormula(settings.initialK);
+  }
+  control(&quot;reset&quot;).onclick = () =&gt; {
+    restoreDefaults();
+    sendPositions([]);
+  };
+  control(&quot;fold&quot;).onclick = () =&gt; {
+    const closed = document.body.classList.toggle(&quot;closed&quot;);
+    control(&quot;fold&quot;).textContent = closed ? &quot;»&quot; : &quot;«&quot;;
+    control(&quot;fold&quot;).setAttribute(&quot;aria-expanded&quot;, String(!closed));
+  };
+
+  if (graph.font) document.documentElement.style.setProperty(&quot;--font&quot;, graph.font);
+  if (graph.sidebar === false) control(&quot;fold&quot;).onclick();
+  restoreDefaults();
+  // Restore only a valid cyclic ordering with the requested number of points.
+  const saved = graph.positions;
+  if (
+    Array.isArray(saved) &amp;&amp;
+    saved.length &amp;&amp;
+    saved.length === angles.length &amp;&amp;
+    saved.every((t) =&gt; Number.isFinite(t) &amp;&amp; t &gt;= 0 &amp;&amp; t &lt; fullTurn)
+  ) {
+    const gaps = saved.map((t, i) =&gt; wrap(saved[(i + 1) % saved.length] - t));
+    const total = gaps.reduce((sum, gap) =&gt; sum + gap, 0);
+    if (gaps.every((gap) =&gt; gap &gt; 0) &amp;&amp; Math.abs(total - fullTurn) &lt; 1e-8) {
+      angles = saved.slice();
+      evenlySpaced = false;
+      draw();
+    }
+  }
+  // Leave a working diagram and a visible warning if a note has an invalid formula.
+  if (!choices.length) {
+    const message = control(&quot;error&quot;).textContent;
+    control(&quot;rule&quot;).value = &quot;2k&quot;;
+    applyFormula(2);
+    control(&quot;rule&quot;).value = settings.formula;
+    control(&quot;error&quot;).textContent = message.split(&quot; Keeping&quot;)[0] + &quot; Showing N = 4.&quot;;
+    if (document.body.classList.contains(&quot;closed&quot;)) control(&quot;fold&quot;).onclick();
+  }
+
+  // Reflect slider values after a drag, an animation step or a reset.
+  function updateTracks() {
+    const ranges = document.querySelectorAll(&#x27;aside input[type=&quot;range&quot;]&#x27;);
+    for (const range of ranges) {
+      const fraction =
+        (Number(range.value) - Number(range.min)) / (Number(range.max) - Number(range.min) || 1);
+      const progress = 100 * fraction + &quot;%&quot;;
+      if (range.style.getPropertyValue(&quot;--progress&quot;) !== progress) {
+        range.style.setProperty(&quot;--progress&quot;, progress);
+      }
+    }
+  }
+  document.querySelector(&quot;aside&quot;).addEventListener(&quot;input&quot;, updateTracks);
+  updateTracks();
+&lt;/script&gt;
+"></iframe></div>
+<p>Consider $m$ isometries $\gamma_{1},\dots,\gamma_{m}\in \nit{PSL}_{2}(\R)$ such that $$ \begin{aligned} \gamma_{k}(L_{k}) = L_{k}^{\prime} \\ P_{k}\cap \gamma_{k}P_{k} = L_{k}^{\prime} \end{aligned} $$<br />
+Then $$ \Gamma:= \left\langle \gamma_{1},\dots,\gamma_{m} \right\rangle  $$ is called a <strong>classical Schottky</strong> subgroup of $\nit{PSL}_{2}(\R)$, or a <strong>Fuchsian classical Schottky group</strong> with respect to</p>
+<ul>
+<li>the <strong>Schottky generating set</strong> $\left\{ \gamma_{1},\dots,\gamma_{m} \right\}$ and</li>
+<li>the <strong>Schottky polygon</strong> $P$</li>
+</ul>
+</div></div>
+
+              </article>
+
+              
+                <footer>
+                  Linked from
+                  
+                    <a href="/wiki/H3oEOiDsJvzCXHyMzgeMw9/">
+                      2 sided Schottky Fuchsian groups
+                    </a>
+                  
+                    <a href="/wiki/sD7QOghp64dmbLScj5QA9Q/">
+                      4 sided Schottky Fuchsian groups
+                    </a>
+                  
+                </footer>
+              
+            </main>
+          </section>
+        
+      </div>
+    </div>
+
+    
+    <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+      <symbol id="file" viewBox="0 0 24 24">
+        <path d="M6 3h8l5 5v13H6zM14 3v6h5"/>
+      </symbol>
+      <symbol id="sidebar" viewBox="0 0 24 24">
+        <rect x="2" y="4" width="20" height="16" rx="2"/><path d="M9 4v16"/>
+      </symbol>
+      <symbol id="expand" viewBox="0 0 24 24">
+        <path d="M9 4H4v5m11-5h5v5M4 15v5h5m6 0h5v-5"/>
+      </symbol>
+      <symbol id="contract" viewBox="0 0 24 24">
+        <path d="M4 9h5V4m6 0v5h5M4 15h5v5m6 0v-5h5"/>
+      </symbol>
+      <symbol id="back" viewBox="0 0 24 24">
+        <path d="M20 12H4m7-7-7 7 7 7"/>
+      </symbol>
+      <symbol id="search" viewBox="0 0 24 24">
+        <circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/>
+      </symbol>
+    </svg>
+
+    
+    <script>
+      window.MathJax = {
+        tex: {
+          inlineMath: [["$", "$"]],
+          
+          macros: { xRightarrow: ["\\overset{#1}{\\Longrightarrow}", 1] },
+          
+        },
+        svg: { fontCache: "local" },
+        options: { enableMenu: false },
+        startup: {
+          async pageReady() {
+            await MathJax.tex2svgPromise("\\newcommand{\\N}{\\mathbb{N}}\n\\newcommand{\\Q}{\\mathbb{Q}}\n\\newcommand{\\Z}{\\mathbb{Z}}\n\\newcommand{\\R}{\\mathbb{R}}\n\\newcommand{\\C}{\\mathbb{C}}\n\\newcommand{\\H}{\\mathbb{H}}\n\\newcommand{\\O}{\\mathbb{O}}\n\\newcommand{\\F}{\\mathbb{F}}\n\\newcommand{\\g}{\\text{g}}\n\n\\newcommand{\\cosec}[1]{\\mathrm{cosec} #1}\n\n% Derivatives\n\n\\newcommand{\\dd}{\\mathrm{d}}\n\\newcommand{\\ddn}[2]{\\mathrm{d}^{#1} #2}\n\n\\newcommand{\\dv}[1]{\\frac{\\mathrm{d}}{\\mathrm{d} #1}}\n\\newcommand{\\dvf}[2]{\\frac{\\mathrm{d} #1}{\\mathrm{d} #2}}\n\\newcommand{\\dvfn}[3]{\\frac{\\mathrm{d}^{#1} #2}{\\mathrm{d} #3^{#1}}}\n\n\\newcommand{\\pdvf}[2]{\\frac{\\partial #1}{\\partial #2}}\n\\newcommand{\\dpartial}{\\overset{ \\int  }{\\partial}}\n\\newcommand{\\dpvf}[2]{\\frac{\\dpartial #1}{\\partial #2}}\n\n\\newcommand{\\DD}{\\mathfrak{D}}\n\n\n\\newcommand{\\xsim}[1]{\\overset{#1}{\\sim}}\n\n% Algebra\n\\newcommand{\\ip}[1]{\\left\\langle #1 \\right\\rangle}\n\\newcommand{\\norm}[1]{\\left\\Vert #1 \\right\\Vert}\n\n\\newcommand{\\orb}[2]{\\mathrm{orb}_#1 (#2)}\n\\newcommand{\\stab}[2]{\\mathrm{stab}_#1 (#2)}\n\n\\newcommand{\\coker}{\\mathrm{coker}}\n\n\n% Categories\n% \\renewcommand{\\hom}[1]{\\mathsf{Hom_{\\Large #1}}}\n\\newcommand{\\mor}[1]{\\mathrm{#1}}\n\\newcommand{\\cat}[1]{\\mathsf{#1}}\n\n\\newcommand{\\nrm}[1]{\\text{#1 }}\n\\newcommand{\\nit}[1]{\\mathit{#1}}\n\\newcommand{\\nsf}[1]{\\mathsf{#1}}\n\\newcommand{\\nbit}[1]{\\mathbfit{#1}}\n\\newcommand{\\goth}[1]{\\mathfrak{#1}}\n\\newcommand{\\sct}[1][ ]{\\mathbfsfup{\\Gamma #1}}\n\\newcommand{\\mdu}[2]{\\mathop{Mod}_{#1}^{#2}}\n\n\\newcommand{\\isom}{\\cong}\n\\newcommand{\\im}{\\mathrm{im}\\ }\n\n\\def \\T {T}\n\n% Symbol font\n\\newcommand{\\LMsymbol}[1]{\\unicode[Mono]{#1}}\n\n% Save original symbols\n\\let\\LMin\\in\n\\let\\LMnotin\\notin\n\\let\\LMexists\\exists\n\\let\\LMforall\\forall\n\\let\\LMemptyset\\emptyset\n\\let\\LMvarnothing\\varnothing\n\\let\\LMland\\land\n\\let\\LMwedge\\wedge\n\\let\\LMlor\\lor\n\\let\\LMvee\\vee\n\\let\\LMsim\\sim\n\\let\\LMto\\to\n\\let\\LMrightarrow\\rightarrow\n\\let\\LMleftrightarrow\\leftrightarrow\n\n\\newcommand{\\lm}[1]{%\n  % Substitute symbols\n  \\def\\in{\\mathrel{\\LMsymbol{x2208}}}%\n  \\def\\notin{\\mathrel{\\LMsymbol{x2209}}}%\n  \\def\\exists{\\LMsymbol{x2203}}%\n  \\def\\forall{\\LMsymbol{x2200}}%\n  \\def\\emptyset{\\LMsymbol{x2205}}%\n  \\def\\varnothing{\\LMsymbol{x2205}}%\n  \\def\\land{\\mathbin{\\LMsymbol{x2227}}}%\n  \\let\\wedge\\land\n  \\def\\lor{\\mathbin{\\LMsymbol{x2228}}}%\n  \\let\\vee\\lor\n  \\def\\sim{\\mathrel{\\LMsymbol{x223C}}}%\n  \\def\\to{\\mathrel{\\LMsymbol{x2192}}}%\n  \\let\\rightarrow\\to\n  \\def\\leftrightarrow{\\mathrel{\\LMsymbol{x2194}}}%\n  % Render\n  \\boxed{\\mathtt{#1}}%\n  % Restore originals\n  \\let\\in\\LMin\n  \\let\\notin\\LMnotin\n  \\let\\exists\\LMexists\n  \\let\\forall\\LMforall\n  \\let\\emptyset\\LMemptyset\n  \\let\\varnothing\\LMvarnothing\n  \\let\\land\\LMland\n  \\let\\wedge\\LMwedge\n  \\let\\lor\\LMlor\n  \\let\\vee\\LMvee\n  \\let\\sim\\LMsim\n  \\let\\to\\LMto\n  \\let\\rightarrow\\LMrightarrow\n  \\let\\leftrightarrow\\LMleftrightarrow\n}\n\n\\newcommand{\\ln}[1]{  \\left\\langle \\bbox[#424242, 5px]{\\mathtt{#1}} \\right\\rangle}\n\n% cd\n\n% \\newcommand{\\ra}[1]{\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\xrightarrow{\\quad#1\\quad}\\!\\!\\!\\!\\!\\!\\!\\!}\n% \\newcommand{\\da}[1]{\\left\\downarrow{\\scriptstyle#1}\\vphantom{\\displaystyle\\int_0^1}\\right.}\n% \\newcommand{\\ua}[1]{\\left\\uparrow{\\scriptstyle#1}\\vphantom{\\displaystyle\\int_0^1}\\right.}\n\n\n\\newcommand{\\ra}[1]{\\kern-1.5ex\\xrightarrow{\\ \\ #1\\ \\ }\\phantom{}\\kern-1.5ex}\n\\newcommand{\\ras}[1]{\\kern-1.5ex\\xrightarrow{\\ \\ \\smash{#1}\\ \\ }\\phantom{}\\kern-1.5ex}\n\\newcommand{\\da}[1]{\\bigg\\downarrow\\raise.5ex\\rlap{\\scriptstyle#1}}\n\\newcommand{\\ua}[1]{\\bigg\\uparrow\\raise.5ex\\rlap{\\scriptstyle#1}}\n\n% left mapsto arrow\n\n\\newcommand{\\mapsfrom}{\\leftarrow\\!\\shortmid}\n\\newcommand{\\longmapsfrom}{\\longleftarrow\\!\\shortmid}\n\n\n\n\\newcommand{\\Sha}{\u0428}\n\n\n\\newcommand\\lq[2]{{_{\\Large #2}}\\big\\backslash{^{\\Large #1}}}\n\\newcommand\\rq[2]{{^{\\Large #1}} \\big/ {_{\\Large #2}}}\n\n\n\\renewcommand{\\emptyset}{\\varnothing}");
+            return MathJax.startup.defaultPageReady();
+          }
+        }
+      };
+    </script>
+    <script defer src="/wiki/math.js"></script>
+
+    
+    <script id="graph" type="application/json">[{"id": "igBwdhoIItlI1lEcK6vZQQ", "parents": [], "status": "", "title": "$3$-regular tree does not quasiisometrically embed in $\\R^{d}$"}, {"id": "tFakGu168iAP4Ugnh2gr1W", "parents": [], "status": "\u26a0\ufe0f", "title": "$\\C \\setminus \\left\\{ 0,1 \\right\\} \\isom_{\\cat{Man}_{\\C}} \\lq{\\R \\pmb{H}^{2}}{\\nit{PSL}_{2}(\\Z)[2]}$"}, {"id": "H3oEOiDsJvzCXHyMzgeMw9", "parents": [{"id": "Jb2vstdtIdjKy0VlxO2M2S", "title": "Schottky groups"}], "status": "", "title": "2 sided Schottky Fuchsian groups"}, {"id": "sD7QOghp64dmbLScj5QA9Q", "parents": [{"id": "Jb2vstdtIdjKy0VlxO2M2S", "title": "Schottky groups"}], "status": "", "title": "4 sided Schottky Fuchsian groups"}, {"id": "FgOWyjP9ISblBSemAkvsVn", "parents": [], "status": "", "title": "A 1-form is exact $\\iff$ integral is zero"}, {"id": "B9FMKDb4ra3AqNlXax9Zt5", "parents": [], "status": "", "title": "A sequence of pointwise convergent functions on a set"}, {"id": "TsSHWiAWEkBaOrxGWh7JUU", "parents": [{"id": "B9FMKDb4ra3AqNlXax9Zt5", "title": "A sequence of pointwise convergent functions on a set"}], "status": "", "title": "A sequence of pointwise convergent measurable functions"}, {"id": "BeRB1r3MNXRZ03EUSLAPO0", "parents": [], "status": "\u26a0\ufe0f", "title": "Amenable normal subgroups of discrete subgroups and conformal density at infinity"}, {"id": "F7knmIo8Qgpv9DsuxgFwxH", "parents": [], "status": "", "title": "Average of elements in an ordered field"}, {"id": "5VcQyed7PYJqIKpZiHIwQe", "parents": [], "status": "", "title": "Base expansion of $[0,1]$"}, {"id": "tGwr4Br4Bbt8EGV4x4Qay8", "parents": [], "status": "", "title": "Conformal density at infinity"}, {"id": "7yYwoI0GL2CST1b16HMaa6", "parents": [], "status": "", "title": "Conservative and dissipative"}, {"id": "4TpHFcU8ZJcn0MUEqGhZvn", "parents": [], "status": "", "title": "Covering space of a topological space"}, {"id": "uTXBdgQuxUnqqiQoquOivj", "parents": [], "status": "", "title": "Euler product"}, {"id": "B6b0X8MYjitY6t3lUeOBnj", "parents": [], "status": "", "title": "Exponential growth rate of a Gromov hyperbolic group"}, {"id": "f4u7pQCVAOImwpaXi6ZO9s", "parents": [{"id": "h4aWFkELzP82TujXBN04uF", "title": "Fixed point of a continuous endomorphism on the compact ball"}], "status": "", "title": "Fixed point of a continuous endomorphism on a compact convex set"}, {"id": "h4aWFkELzP82TujXBN04uF", "parents": [], "status": "", "title": "Fixed point of a continuous endomorphism on the compact ball"}, {"id": "HI7V9Rab1Uqr5JeXwstV0H", "parents": [], "status": "", "title": "Holomorphic functions on open subsets of $\\C$"}, {"id": "IfOeV100vyFmUw2lafydY4", "parents": [], "status": "", "title": "Laplacian on compact hyperbolic surfaces"}, {"id": "2tbOvjKnV64PZNPNj9y1WP", "parents": [], "status": "", "title": "Local homeomorphisms between topological spaces"}, {"id": "SjfvfK1FtUG1SHN2qXnkYA", "parents": [], "status": "", "title": "Operator norm of a self-adjoint endomorphism is the angular displacement"}, {"id": "uPL6QzQT17EIa5hvdPIEbB", "parents": [], "status": "", "title": "Ordered fields with connected unit interval"}, {"id": "UQTsKFViPaWa0Y2JGHF4Lx", "parents": [], "status": "\ud83e\udeb4", "title": "Proper maps between topological spaces"}, {"id": "RTsn4RiKSeMAmg2URBixLH", "parents": [], "status": "", "title": "Rational approximation of holomorphic functions"}, {"id": "Jb2vstdtIdjKy0VlxO2M2S", "parents": [], "status": "", "title": "Schottky groups"}, {"id": "CFfBAwraOqj96hJnqzdpK0", "parents": [], "status": "", "title": "Set operations upto null sets"}, {"id": "Zu6v90wYn1iZnkauvbX8ue", "parents": [], "status": "", "title": "Space of monotone sequences in $\\N$"}, {"id": "3hMTvYl3wUXOaIG1woY9K2", "parents": [], "status": "", "title": "Spectral theorem for compact operators on a Hilbert space"}, {"id": "thZcyzml4BakN8qG5CFQqE", "parents": [], "status": "\u26a0\ufe0f", "title": "Spectrum of the Laplacian on a compact Riemann manifold possibly with boundary"}, {"id": "ktnzEOjcpDjrWyFadv1ufz", "parents": [{"id": "IfOeV100vyFmUw2lafydY4", "title": "Laplacian on compact hyperbolic surfaces"}], "status": "", "title": "Trace of the Laplacian on a compact hyperbolic surface"}, {"id": "u4nLTsU4Z6KY6v3390rJva", "parents": [], "status": "", "title": "Visual metrics at the boundary at infinity of CAT(0) Riemannian manifolds"}, {"id": "cvq5Fz2jsXyen5CUm4VcJG", "parents": [{"id": "4TpHFcU8ZJcn0MUEqGhZvn", "title": "Covering space of a topological space"}, {"id": "2tbOvjKnV64PZNPNj9y1WP", "title": "Local homeomorphisms between topological spaces"}], "status": "", "title": "When is a local homeomorphism between topological spaces a covering map?"}, {"id": "WUDIIg2edR7Myi7oodnZya", "parents": [], "status": "", "title": "Yamamoto\u0027s Schottky group"}]</script>
+    <script src="/wiki/stack.js"></script>
+  </body>
+</html>

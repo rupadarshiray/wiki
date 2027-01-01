@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en" data-base="/wiki/">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Conservative and dissipative · ℝ²</title>
+    <link rel="stylesheet" href="/wiki/style.css">
+
+    
+    <style>
+      :root {
+        --reading-size: 18px;
+        --leading: 1.65;
+        --measure: none;
+      }
+    </style>
+  </head>
+
+  <body data-font="sans" data-paper="auto">
+    
+    <aside id="rail">
+      <header>
+        <a href="/wiki/" class="brand">ℝ²</a>
+        <a href="/wiki/">Math wiki</a>
+        <button id="hide" title="Hide graph" aria-label="Hide graph">
+          <svg><use href="#sidebar"/></svg>
+        </button>
+      </header>
+
+      
+
+      <label class="search">
+        <svg><use href="#search"/></svg>
+        <input id="note-search" type="search" placeholder="Search notes" aria-label="Search notes">
+        <kbd>/</kbd>
+      </label>
+
+      <div class="key">
+        <a href="/wiki/">All 33 notes</a>
+      </div>
+
+      
+      <nav id="parent-graph" aria-label="Parent graph"></nav>
+      <div
+        id="resize"
+        role="separator"
+        aria-label="Resize graph"
+        aria-orientation="vertical"
+        tabindex="0"
+      ></div>
+    </aside>
+
+    
+    <div id="workspace">
+      <div id="trail">
+        <button id="toggle" title="Show graph" aria-label="Show graph">
+          <svg><use href="#sidebar"/></svg>
+        </button>
+      </div>
+
+      <div id="stack" data-pane-width="auto">
+        
+          <section class="panel" data-id="7yYwoI0GL2CST1b16HMaa6">
+            
+            <button class="spine" title="Conservative and dissipative">
+              <svg><use href="#file"/></svg>
+              <span>Conservative and dissipative</span>
+            </button>
+
+            <div class="bar">
+              <button class="prev" title="Back" aria-label="Back">
+                <svg><use href="#back"/></svg>
+              </button>
+              <button class="forward" title="Forward" aria-label="Forward">
+                <svg><use href="#back"/></svg>
+              </button>
+              <button class="expand" title="Full width" aria-label="Full width">
+                <svg><use href="#expand"/></svg>
+              </button>
+              <button class="close" aria-label="Close note" title="Close note">×</button>
+            </div>
+
+            
+            <main class="">
+              <h1>Conservative and dissipative</h1>
+
+              
+
+              <article>
+                <div class="callout" data-kind="definition"><div class="callout-title"><span class="kind"><span>Definition.</span></span><span class="caption">Wandering subsets</span></div><div class="callout-body"><p>A measurable set $W \subseteq X$ is said to be <strong>wandering</strong> if the sets $$ W, T^{-1}W, T^{-2}W , \dots $$ are pairwise null-disjoint.<span id="1mgnkn"></span></p>
+</div></div>
+<div class="callout" data-kind="definition"><div class="callout-title"><span class="kind"><span>Definition.</span></span><span class="caption">Conservative measurable map</span></div><div class="callout-body"><p>A non-singular measurable map $T:X\to X$<br />
+The map $T$ is said to be <strong>conservative</strong> if any of the following equivalent conditions holds.</p>
+<ol>
+<li><em>(conserving)</em> For every measurable $A \subseteq X, \mu(A)&gt;0$ there exists $n\geq 1$ such that $$ \mu(A\cap T^{-n}A)&gt;0 $$</li>
+<li><em>(infinitely conserving)</em> For every measurable $A \subseteq X, \mu(A)&gt;0$ we have $$ \left\vert \left\{ n\geq 1\middle\vert \mu(A\cap T^{-n}A) &gt; 0 \right\} \right\vert = \infty  $$</li>
+<li><em>(not wandering)</em> Every <a href="/wiki/7yYwoI0GL2CST1b16HMaa6/#1mgnkn">wandering set</a> has measure zero.</li>
+<li><em>(recurrent)</em> For every measurable $A\subseteq X$, almost every point of $A$ returns to $A$ at least once $$ A\subseteq_{[\mu]}\bigcup_{n\geq 1}T^{-n}A $$</li>
+<li><em>(infinitely recurrent)</em> For every measurable $A\subseteq X$, almost every point of $A$ returns to $A$ infinitely often $$ A\subseteq_{[\mu]}\bigcap_{k\geq 1}\bigcup_{n\geq k}T^{-n}A $$ $\iff$ every non-negative measurable function $f$ on $X$ $$ \sum_{n\geq 0}f(T^nx)=\infty \quad\text{for almost every }x\in\{f&gt;0\} $$</li>
+<li><em>(incompressible)</em> For every measurable $A\subseteq X$ $$ A\subseteq_{[\mu]}T^{-1}A\implies A=_{[\mu]}T^{-1}A $$</li>
+</ol>
+<p>The map $T$ is said to be <strong>dissipative</strong> if it is not conservative.</p>
+</div></div>
+<div class="callout" data-kind="definition"><div class="callout-title"><span class="kind"><span>Definition.</span></span><span class="caption">Conservative and dissipative group actions</span></div><div class="callout-body"><p>Let $(X,\goth{M}, \mu)$ be a probability space and $\Gamma$ be a countable group which acts $\Phi:\Gamma \curvearrowright X$ by non-singular maps.<br />
+The action $\Phi$ on a measurable subset $Y \subseteq X$ is <strong>conservative</strong> if for any measurable subset $B \subseteq Y$ with $\mu(B)&gt;0$ the set $$ \left\{ \gamma\in \Gamma \middle\vert \mu(B\cap \gamma B ) &gt;0 \right\}  $$ is infinite.<br />
+The action $\Phi$ on an invariant measurable subset $Z \subseteq X$ is <strong>dissipative</strong> if there is a measurable subset $B \subseteq Z$ such that $$ \begin{aligned} \forall \gamma \in \Gamma \setminus \left\{ \mathsf{Id} \right\} , \mu(B\cap \gamma B)=0\\ \bigcup_{\gamma\in \Gamma} \gamma B = Z \end{aligned} $$</p>
+</div></div>
+
+              </article>
+
+              
+            </main>
+          </section>
+        
+      </div>
+    </div>
+
+    
+    <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+      <symbol id="file" viewBox="0 0 24 24">
+        <path d="M6 3h8l5 5v13H6zM14 3v6h5"/>
+      </symbol>
+      <symbol id="sidebar" viewBox="0 0 24 24">
+        <rect x="2" y="4" width="20" height="16" rx="2"/><path d="M9 4v16"/>
+      </symbol>
+      <symbol id="expand" viewBox="0 0 24 24">
+        <path d="M9 4H4v5m11-5h5v5M4 15v5h5m6 0h5v-5"/>
+      </symbol>
+      <symbol id="contract" viewBox="0 0 24 24">
+        <path d="M4 9h5V4m6 0v5h5M4 15h5v5m6 0v-5h5"/>
+      </symbol>
+      <symbol id="back" viewBox="0 0 24 24">
+        <path d="M20 12H4m7-7-7 7 7 7"/>
+      </symbol>
+      <symbol id="search" viewBox="0 0 24 24">
+        <circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/>
+      </symbol>
+    </svg>
+
+    
+    <script>
+      window.MathJax = {
+        tex: {
+          inlineMath: [["$", "$"]],
+          
+          macros: { xRightarrow: ["\\overset{#1}{\\Longrightarrow}", 1] },
+          
+        },
+        svg: { fontCache: "local" },
+        options: { enableMenu: false },
+        startup: {
+          async pageReady() {
+            await MathJax.tex2svgPromise("\\newcommand{\\N}{\\mathbb{N}}\n\\newcommand{\\Q}{\\mathbb{Q}}\n\\newcommand{\\Z}{\\mathbb{Z}}\n\\newcommand{\\R}{\\mathbb{R}}\n\\newcommand{\\C}{\\mathbb{C}}\n\\newcommand{\\H}{\\mathbb{H}}\n\\newcommand{\\O}{\\mathbb{O}}\n\\newcommand{\\F}{\\mathbb{F}}\n\\newcommand{\\g}{\\text{g}}\n\n\\newcommand{\\cosec}[1]{\\mathrm{cosec} #1}\n\n% Derivatives\n\n\\newcommand{\\dd}{\\mathrm{d}}\n\\newcommand{\\ddn}[2]{\\mathrm{d}^{#1} #2}\n\n\\newcommand{\\dv}[1]{\\frac{\\mathrm{d}}{\\mathrm{d} #1}}\n\\newcommand{\\dvf}[2]{\\frac{\\mathrm{d} #1}{\\mathrm{d} #2}}\n\\newcommand{\\dvfn}[3]{\\frac{\\mathrm{d}^{#1} #2}{\\mathrm{d} #3^{#1}}}\n\n\\newcommand{\\pdvf}[2]{\\frac{\\partial #1}{\\partial #2}}\n\\newcommand{\\dpartial}{\\overset{ \\int  }{\\partial}}\n\\newcommand{\\dpvf}[2]{\\frac{\\dpartial #1}{\\partial #2}}\n\n\\newcommand{\\DD}{\\mathfrak{D}}\n\n\n\\newcommand{\\xsim}[1]{\\overset{#1}{\\sim}}\n\n% Algebra\n\\newcommand{\\ip}[1]{\\left\\langle #1 \\right\\rangle}\n\\newcommand{\\norm}[1]{\\left\\Vert #1 \\right\\Vert}\n\n\\newcommand{\\orb}[2]{\\mathrm{orb}_#1 (#2)}\n\\newcommand{\\stab}[2]{\\mathrm{stab}_#1 (#2)}\n\n\\newcommand{\\coker}{\\mathrm{coker}}\n\n\n% Categories\n% \\renewcommand{\\hom}[1]{\\mathsf{Hom_{\\Large #1}}}\n\\newcommand{\\mor}[1]{\\mathrm{#1}}\n\\newcommand{\\cat}[1]{\\mathsf{#1}}\n\n\\newcommand{\\nrm}[1]{\\text{#1 }}\n\\newcommand{\\nit}[1]{\\mathit{#1}}\n\\newcommand{\\nsf}[1]{\\mathsf{#1}}\n\\newcommand{\\nbit}[1]{\\mathbfit{#1}}\n\\newcommand{\\goth}[1]{\\mathfrak{#1}}\n\\newcommand{\\sct}[1][ ]{\\mathbfsfup{\\Gamma #1}}\n\\newcommand{\\mdu}[2]{\\mathop{Mod}_{#1}^{#2}}\n\n\\newcommand{\\isom}{\\cong}\n\\newcommand{\\im}{\\mathrm{im}\\ }\n\n\\def \\T {T}\n\n% Symbol font\n\\newcommand{\\LMsymbol}[1]{\\unicode[Mono]{#1}}\n\n% Save original symbols\n\\let\\LMin\\in\n\\let\\LMnotin\\notin\n\\let\\LMexists\\exists\n\\let\\LMforall\\forall\n\\let\\LMemptyset\\emptyset\n\\let\\LMvarnothing\\varnothing\n\\let\\LMland\\land\n\\let\\LMwedge\\wedge\n\\let\\LMlor\\lor\n\\let\\LMvee\\vee\n\\let\\LMsim\\sim\n\\let\\LMto\\to\n\\let\\LMrightarrow\\rightarrow\n\\let\\LMleftrightarrow\\leftrightarrow\n\n\\newcommand{\\lm}[1]{%\n  % Substitute symbols\n  \\def\\in{\\mathrel{\\LMsymbol{x2208}}}%\n  \\def\\notin{\\mathrel{\\LMsymbol{x2209}}}%\n  \\def\\exists{\\LMsymbol{x2203}}%\n  \\def\\forall{\\LMsymbol{x2200}}%\n  \\def\\emptyset{\\LMsymbol{x2205}}%\n  \\def\\varnothing{\\LMsymbol{x2205}}%\n  \\def\\land{\\mathbin{\\LMsymbol{x2227}}}%\n  \\let\\wedge\\land\n  \\def\\lor{\\mathbin{\\LMsymbol{x2228}}}%\n  \\let\\vee\\lor\n  \\def\\sim{\\mathrel{\\LMsymbol{x223C}}}%\n  \\def\\to{\\mathrel{\\LMsymbol{x2192}}}%\n  \\let\\rightarrow\\to\n  \\def\\leftrightarrow{\\mathrel{\\LMsymbol{x2194}}}%\n  % Render\n  \\boxed{\\mathtt{#1}}%\n  % Restore originals\n  \\let\\in\\LMin\n  \\let\\notin\\LMnotin\n  \\let\\exists\\LMexists\n  \\let\\forall\\LMforall\n  \\let\\emptyset\\LMemptyset\n  \\let\\varnothing\\LMvarnothing\n  \\let\\land\\LMland\n  \\let\\wedge\\LMwedge\n  \\let\\lor\\LMlor\n  \\let\\vee\\LMvee\n  \\let\\sim\\LMsim\n  \\let\\to\\LMto\n  \\let\\rightarrow\\LMrightarrow\n  \\let\\leftrightarrow\\LMleftrightarrow\n}\n\n\\newcommand{\\ln}[1]{  \\left\\langle \\bbox[#424242, 5px]{\\mathtt{#1}} \\right\\rangle}\n\n% cd\n\n% \\newcommand{\\ra}[1]{\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\xrightarrow{\\quad#1\\quad}\\!\\!\\!\\!\\!\\!\\!\\!}\n% \\newcommand{\\da}[1]{\\left\\downarrow{\\scriptstyle#1}\\vphantom{\\displaystyle\\int_0^1}\\right.}\n% \\newcommand{\\ua}[1]{\\left\\uparrow{\\scriptstyle#1}\\vphantom{\\displaystyle\\int_0^1}\\right.}\n\n\n\\newcommand{\\ra}[1]{\\kern-1.5ex\\xrightarrow{\\ \\ #1\\ \\ }\\phantom{}\\kern-1.5ex}\n\\newcommand{\\ras}[1]{\\kern-1.5ex\\xrightarrow{\\ \\ \\smash{#1}\\ \\ }\\phantom{}\\kern-1.5ex}\n\\newcommand{\\da}[1]{\\bigg\\downarrow\\raise.5ex\\rlap{\\scriptstyle#1}}\n\\newcommand{\\ua}[1]{\\bigg\\uparrow\\raise.5ex\\rlap{\\scriptstyle#1}}\n\n% left mapsto arrow\n\n\\newcommand{\\mapsfrom}{\\leftarrow\\!\\shortmid}\n\\newcommand{\\longmapsfrom}{\\longleftarrow\\!\\shortmid}\n\n\n\n\\newcommand{\\Sha}{\u0428}\n\n\n\\newcommand\\lq[2]{{_{\\Large #2}}\\big\\backslash{^{\\Large #1}}}\n\\newcommand\\rq[2]{{^{\\Large #1}} \\big/ {_{\\Large #2}}}\n\n\n\\renewcommand{\\emptyset}{\\varnothing}");
+            return MathJax.startup.defaultPageReady();
+          }
+        }
+      };
+    </script>
+    <script defer src="/wiki/math.js"></script>
+
+    
+    <script id="graph" type="application/json">[{"id": "igBwdhoIItlI1lEcK6vZQQ", "parents": [], "status": "", "title": "$3$-regular tree does not quasiisometrically embed in $\\R^{d}$"}, {"id": "tFakGu168iAP4Ugnh2gr1W", "parents": [], "status": "\u26a0\ufe0f", "title": "$\\C \\setminus \\left\\{ 0,1 \\right\\} \\isom_{\\cat{Man}_{\\C}} \\lq{\\R \\pmb{H}^{2}}{\\nit{PSL}_{2}(\\Z)[2]}$"}, {"id": "H3oEOiDsJvzCXHyMzgeMw9", "parents": [{"id": "Jb2vstdtIdjKy0VlxO2M2S", "title": "Schottky groups"}], "status": "", "title": "2 sided Schottky Fuchsian groups"}, {"id": "sD7QOghp64dmbLScj5QA9Q", "parents": [{"id": "Jb2vstdtIdjKy0VlxO2M2S", "title": "Schottky groups"}], "status": "", "title": "4 sided Schottky Fuchsian groups"}, {"id": "FgOWyjP9ISblBSemAkvsVn", "parents": [], "status": "", "title": "A 1-form is exact $\\iff$ integral is zero"}, {"id": "B9FMKDb4ra3AqNlXax9Zt5", "parents": [], "status": "", "title": "A sequence of pointwise convergent functions on a set"}, {"id": "TsSHWiAWEkBaOrxGWh7JUU", "parents": [{"id": "B9FMKDb4ra3AqNlXax9Zt5", "title": "A sequence of pointwise convergent functions on a set"}], "status": "", "title": "A sequence of pointwise convergent measurable functions"}, {"id": "BeRB1r3MNXRZ03EUSLAPO0", "parents": [], "status": "\u26a0\ufe0f", "title": "Amenable normal subgroups of discrete subgroups and conformal density at infinity"}, {"id": "F7knmIo8Qgpv9DsuxgFwxH", "parents": [], "status": "", "title": "Average of elements in an ordered field"}, {"id": "5VcQyed7PYJqIKpZiHIwQe", "parents": [], "status": "", "title": "Base expansion of $[0,1]$"}, {"id": "tGwr4Br4Bbt8EGV4x4Qay8", "parents": [], "status": "", "title": "Conformal density at infinity"}, {"id": "7yYwoI0GL2CST1b16HMaa6", "parents": [], "status": "", "title": "Conservative and dissipative"}, {"id": "4TpHFcU8ZJcn0MUEqGhZvn", "parents": [], "status": "", "title": "Covering space of a topological space"}, {"id": "uTXBdgQuxUnqqiQoquOivj", "parents": [], "status": "", "title": "Euler product"}, {"id": "B6b0X8MYjitY6t3lUeOBnj", "parents": [], "status": "", "title": "Exponential growth rate of a Gromov hyperbolic group"}, {"id": "f4u7pQCVAOImwpaXi6ZO9s", "parents": [{"id": "h4aWFkELzP82TujXBN04uF", "title": "Fixed point of a continuous endomorphism on the compact ball"}], "status": "", "title": "Fixed point of a continuous endomorphism on a compact convex set"}, {"id": "h4aWFkELzP82TujXBN04uF", "parents": [], "status": "", "title": "Fixed point of a continuous endomorphism on the compact ball"}, {"id": "HI7V9Rab1Uqr5JeXwstV0H", "parents": [], "status": "", "title": "Holomorphic functions on open subsets of $\\C$"}, {"id": "IfOeV100vyFmUw2lafydY4", "parents": [], "status": "", "title": "Laplacian on compact hyperbolic surfaces"}, {"id": "2tbOvjKnV64PZNPNj9y1WP", "parents": [], "status": "", "title": "Local homeomorphisms between topological spaces"}, {"id": "SjfvfK1FtUG1SHN2qXnkYA", "parents": [], "status": "", "title": "Operator norm of a self-adjoint endomorphism is the angular displacement"}, {"id": "uPL6QzQT17EIa5hvdPIEbB", "parents": [], "status": "", "title": "Ordered fields with connected unit interval"}, {"id": "UQTsKFViPaWa0Y2JGHF4Lx", "parents": [], "status": "\ud83e\udeb4", "title": "Proper maps between topological spaces"}, {"id": "RTsn4RiKSeMAmg2URBixLH", "parents": [], "status": "", "title": "Rational approximation of holomorphic functions"}, {"id": "Jb2vstdtIdjKy0VlxO2M2S", "parents": [], "status": "", "title": "Schottky groups"}, {"id": "CFfBAwraOqj96hJnqzdpK0", "parents": [], "status": "", "title": "Set operations upto null sets"}, {"id": "Zu6v90wYn1iZnkauvbX8ue", "parents": [], "status": "", "title": "Space of monotone sequences in $\\N$"}, {"id": "3hMTvYl3wUXOaIG1woY9K2", "parents": [], "status": "", "title": "Spectral theorem for compact operators on a Hilbert space"}, {"id": "thZcyzml4BakN8qG5CFQqE", "parents": [], "status": "\u26a0\ufe0f", "title": "Spectrum of the Laplacian on a compact Riemann manifold possibly with boundary"}, {"id": "ktnzEOjcpDjrWyFadv1ufz", "parents": [{"id": "IfOeV100vyFmUw2lafydY4", "title": "Laplacian on compact hyperbolic surfaces"}], "status": "", "title": "Trace of the Laplacian on a compact hyperbolic surface"}, {"id": "u4nLTsU4Z6KY6v3390rJva", "parents": [], "status": "", "title": "Visual metrics at the boundary at infinity of CAT(0) Riemannian manifolds"}, {"id": "cvq5Fz2jsXyen5CUm4VcJG", "parents": [{"id": "4TpHFcU8ZJcn0MUEqGhZvn", "title": "Covering space of a topological space"}, {"id": "2tbOvjKnV64PZNPNj9y1WP", "title": "Local homeomorphisms between topological spaces"}], "status": "", "title": "When is a local homeomorphism between topological spaces a covering map?"}, {"id": "WUDIIg2edR7Myi7oodnZya", "parents": [], "status": "", "title": "Yamamoto\u0027s Schottky group"}]</script>
+    <script src="/wiki/stack.js"></script>
+  </body>
+</html>

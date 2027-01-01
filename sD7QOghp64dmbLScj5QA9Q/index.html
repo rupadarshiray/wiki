@@ -1,0 +1,1574 @@
+<!doctype html>
+<html lang="en" data-base="/wiki/">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>4 sided Schottky Fuchsian groups · ℝ²</title>
+    <link rel="stylesheet" href="/wiki/style.css">
+
+    
+    <style>
+      :root {
+        --reading-size: 18px;
+        --leading: 1.65;
+        --measure: none;
+      }
+    </style>
+  </head>
+
+  <body data-font="sans" data-paper="auto">
+    
+    <aside id="rail">
+      <header>
+        <a href="/wiki/" class="brand">ℝ²</a>
+        <a href="/wiki/">Math wiki</a>
+        <button id="hide" title="Hide graph" aria-label="Hide graph">
+          <svg><use href="#sidebar"/></svg>
+        </button>
+      </header>
+
+      
+
+      <label class="search">
+        <svg><use href="#search"/></svg>
+        <input id="note-search" type="search" placeholder="Search notes" aria-label="Search notes">
+        <kbd>/</kbd>
+      </label>
+
+      <div class="key">
+        <a href="/wiki/">All 33 notes</a>
+      </div>
+
+      
+      <nav id="parent-graph" aria-label="Parent graph"></nav>
+      <div
+        id="resize"
+        role="separator"
+        aria-label="Resize graph"
+        aria-orientation="vertical"
+        tabindex="0"
+      ></div>
+    </aside>
+
+    
+    <div id="workspace">
+      <div id="trail">
+        <button id="toggle" title="Show graph" aria-label="Show graph">
+          <svg><use href="#sidebar"/></svg>
+        </button>
+      </div>
+
+      <div id="stack" data-pane-width="auto">
+        
+          <section class="panel" data-id="sD7QOghp64dmbLScj5QA9Q">
+            
+            <button class="spine" title="4 sided Schottky Fuchsian groups">
+              <svg><use href="#file"/></svg>
+              <span>4 sided Schottky Fuchsian groups</span>
+            </button>
+
+            <div class="bar">
+              <button class="prev" title="Back" aria-label="Back">
+                <svg><use href="#back"/></svg>
+              </button>
+              <button class="forward" title="Forward" aria-label="Forward">
+                <svg><use href="#back"/></svg>
+              </button>
+              <button class="expand" title="Full width" aria-label="Full width">
+                <svg><use href="#expand"/></svg>
+              </button>
+              <button class="close" aria-label="Close note" title="Close note">×</button>
+            </div>
+
+            
+            <main class="">
+              <h1>4 sided Schottky Fuchsian groups</h1>
+
+              
+                <div class="crumb">
+                  
+                    <a href="/wiki/Jb2vstdtIdjKy0VlxO2M2S/">Schottky groups</a>
+                  
+                </div>
+              
+
+              <article>
+                <div class="dv-drawing"><iframe title="Schottky side pairings" sandbox="allow-scripts" style="max-height:890px;min-height:560px" srcdoc="&lt;!doctype html&gt;
+&lt;meta charset=&quot;utf-8&quot; /&gt;
+&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,initial-scale=1&quot; /&gt;
+&lt;title&gt;Schottky side pairings&lt;/title&gt;
+&lt;meta http-equiv=&quot;Content-Security-Policy&quot; content=&quot;default-src &#x27;none&#x27;; script-src &#x27;unsafe-inline&#x27;; style-src &#x27;unsafe-inline&#x27;; img-src data:&quot;&gt;&lt;meta name=&quot;graph-settings&quot; content=&quot;%7B%22size%22%3A890%2C%22fill%22%3A%22%23ffde17%22%2C%22sides%22%3A%22%23000000%22%2C%22lineWidth%22%3A2.5%2C%22shading%22%3A100%2C%22sidebar%22%3Atrue%2C%22positions%22%3A%5B5.157088062083414%2C1.2236221276300565%2C1.4545713365059267%2C1.8617651832189495%2C1.913765183218949%2C4.2676898986859655%2C4.319689898685965%2C5.105088062083414%5D%2C%22pairing%22%3A%5B0%2C0%2C2.347916489014885%2C2.711186375176686%2C2.383730104134024%2C4.529062521698457%2C-0.017592525306237974%2C0.0740484751004274%5D%7D&quot;&gt;&lt;style&gt;.size-row { display: none !important }&lt;/style&gt;
+&lt;style&gt;
+  :root {
+    --font:
+      LMSans10, LMSans12, LMRoman9, LMRoman10, LMRoman8, LMSans17, &quot;Latin Modern Sans 10&quot;, C059,
+      system-ui, sans-serif;
+    --paper: white;
+    --ink: #1c1d1a;
+    --muted: #61635e;
+    --line: #e0e1db;
+    --soft: #f0f1eb;
+    --accent: #ffde17;
+    --grid: #e8e8e6;
+  }
+  * {
+    box-sizing: border-box;
+  }
+  body {
+    margin: 0;
+    background: white;
+    color: var(--ink);
+    font: 16px/1.25 var(--font);
+    display: grid;
+    grid-template-columns: clamp(254px, 30vw, 304px) minmax(0, 1fr);
+    height: 100dvh;
+  }
+  aside {
+    background: #fafaf7;
+    overflow: auto;
+    border-right: 1px solid var(--line);
+    scrollbar-width: thin;
+    scrollbar-color: #cdcec7 transparent;
+    min-width: 0;
+    overscroll-behavior: contain;
+  }
+  header,
+  .line,
+  .row,
+  .tabs,
+  .formula,
+  .limits,
+  footer,
+  header span {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  header,
+  .line,
+  .row,
+  .limits,
+  footer {
+    justify-content: space-between;
+  }
+  header {
+    padding: 13px 17px 8px;
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: -0.025em;
+  }
+  header span:before {
+    content: &quot;&quot;;
+    width: 25px;
+    height: 25px;
+    background: center/contain no-repeat
+      url(&quot;data:image/svg+xml,%3Csvg xmlns=&#x27;http://www.w3.org/2000/svg&#x27; viewBox=&#x27;0 0 30 30&#x27;%3E%3Ccircle cx=&#x27;15&#x27; cy=&#x27;15&#x27; r=&#x27;13.5&#x27; fill=&#x27;white&#x27; stroke=&#x27;%231c1d1a&#x27; stroke-width=&#x27;1.6&#x27;/%3E%3Cpath d=&#x27;M5.45 5.45Q15 15 24.55 5.45Q15 15 24.55 24.55Q15 15 5.45 24.55Q15 15 5.45 5.45Z&#x27; fill=&#x27;%23ffde17&#x27; stroke=&#x27;%231c1d1a&#x27; stroke-width=&#x27;1.5&#x27;/%3E%3C/svg%3E&quot;);
+  }
+  section,
+  aside &gt; footer {
+    padding: 9px 17px;
+    min-width: 0;
+    border-top: 1px solid var(--line);
+  }
+  .size-row {
+    border: 0;
+    padding-top: 4px;
+  }
+  button,
+  input,
+  select {
+    font: inherit;
+    color: inherit;
+    cursor: pointer;
+    accent-color: #20221f;
+  }
+  button,
+  select,
+  .formula {
+    border: 1px solid #d5d6cf;
+    border-radius: 8px;
+    background: white;
+    padding: 6px 10px;
+    box-shadow: 0 1px 2px #17191408;
+  }
+  button {
+    font-size: 14px;
+    white-space: nowrap;
+  }
+  button:hover,
+  select:hover {
+    border-color: #85867d;
+  }
+  button:focus-visible,
+  select:focus-visible,
+  input:focus-visible,
+  .formula:focus-within {
+    outline: 2px solid #b48c00;
+    outline-offset: 2px;
+  }
+  button:disabled,
+  input:disabled {
+    opacity: 0.5;
+  }
+  #reset {
+    border: none;
+    box-shadow: none;
+    background: none;
+    font-weight: 400;
+    color: var(--muted);
+    padding: 5px 0;
+  }
+  #reset:hover {
+    color: black;
+    text-decoration: underline;
+  }
+  #reset:before {
+    content: &quot;↺&quot;;
+    margin-right: 4px;
+  }
+  .line,
+  .row {
+    min-height: 24px;
+    font-size: 15px;
+  }
+  .line output,
+  .row &gt; output,
+  #k {
+    background: var(--soft);
+    font-size: 14px;
+    font-variant-numeric: tabular-nums;
+    padding: 3px 8px;
+    border-radius: 6px;
+    line-height: 1.2;
+  }
+  .line label,
+  .row label {
+    margin-right: auto;
+  }
+  #k {
+    border: 1px solid var(--line);
+    background: white;
+    font-size: 16px;
+    width: 60px;
+  }
+  input[type=&quot;range&quot;] {
+    width: 100%;
+    margin: 5px 0 0;
+    height: 17px;
+    display: block;
+    appearance: none;
+    background: transparent;
+    --track: var(--ink);
+  }
+  input[type=&quot;range&quot;]::-webkit-slider-runnable-track {
+    height: 4px;
+    border-radius: 6px;
+    background: linear-gradient(
+      to right,
+      var(--track) var(--progress, 0%),
+      #dcded7 var(--progress, 0%)
+    );
+  }
+  input[type=&quot;range&quot;]::-webkit-slider-thumb {
+    appearance: none;
+    width: 14px;
+    height: 14px;
+    background: white;
+    border: 2px solid var(--track);
+    border-radius: 50%;
+    margin-top: -5px;
+    box-shadow: 0 1px 3px #0002;
+  }
+  input[type=&quot;range&quot;]:active::-webkit-slider-thumb {
+    background: var(--accent);
+  }
+  #p {
+    --track: #1856ad;
+  }
+  #q {
+    --track: #b03927;
+  }
+  small,
+  .limits,
+  footer {
+    font-size: 13px;
+    color: var(--muted);
+  }
+  small {
+    display: block;
+    margin-top: 6px;
+    line-height: 1.35;
+  }
+  #play,
+  #spin,
+  #next,
+  #back {
+    padding: 0;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    font-size: 15px;
+  }
+  #play,
+  #spin {
+    font-size: 11px;
+    background: #22231f;
+    color: white;
+    border-color: #22231f;
+  }
+  #play:hover,
+  #spin:hover {
+    background: #494b45;
+  }
+  .formula {
+    font-size: 20px;
+    padding: 7px 11px;
+  }
+  #rule {
+    min-width: 0;
+    flex: 1;
+    padding: 0;
+    border: none;
+    cursor: text;
+    outline: none;
+  }
+  #result {
+    background: var(--accent);
+    border-radius: 5px;
+    white-space: nowrap;
+    font-size: 17px;
+    padding: 2px 8px;
+  }
+  #error {
+    color: #a32713;
+    font-size: 14px;
+  }
+  #even {
+    width: 100%;
+    padding: 8px;
+    font-size: 15px;
+  }
+  select {
+    width: 100%;
+    font-size: 15px;
+    margin: 0;
+  }
+  .tabs {
+    padding: 3px;
+    background: #eaece5;
+    border-radius: 9px;
+    gap: 3px;
+    margin: 9px 0;
+  }
+  .tabs button {
+    border-color: transparent;
+    box-shadow: none;
+    flex: 1;
+    background: transparent;
+    font-size: 16px;
+    padding: 4px 6px;
+    border-radius: 6px;
+  }
+  .tabs button[aria-pressed=&quot;true&quot;] {
+    background: var(--accent);
+    box-shadow: 0 1px 3px #0002;
+  }
+  #mapping {
+    font-size: 16px;
+    text-align: center;
+  }
+  #length {
+    font-size: 14px;
+    margin-top: 5px;
+  }
+  .row + .row,
+  input + .row {
+    margin-top: 6px;
+  }
+  .options {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px 5px;
+  }
+  .compact {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+  label:has(input[type=&quot;checkbox&quot;]) {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    cursor: pointer;
+    font-size: 14px;
+  }
+  input[type=&quot;checkbox&quot;] {
+    margin: 0;
+    appearance: none;
+    width: 24px;
+    height: 14px;
+    border-radius: 12px;
+    background: #c7cac1;
+    padding: 2px;
+    flex: none;
+  }
+  input[type=&quot;checkbox&quot;]:before {
+    display: block;
+    content: &quot;&quot;;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: white;
+    box-shadow: 0 1px 2px #0002;
+  }
+  input[type=&quot;checkbox&quot;]:checked {
+    background: #232420;
+  }
+  input[type=&quot;checkbox&quot;]:checked:before {
+    transform: translateX(10px);
+    background: var(--accent);
+  }
+  footer ~ label {
+    margin-top: 6px;
+  }
+  .key {
+    font-size: 13px;
+    color: var(--muted);
+    line-height: 1.5;
+  }
+  .key span {
+    display: inline-block;
+    width: 20px;
+    margin-right: 8px;
+    vertical-align: middle;
+    border-top: 2px solid #707070;
+  }
+  .key .dashed {
+    border-top-style: dashed;
+  }
+  .key .blue {
+    border-color: #165fae;
+  }
+  main {
+    position: relative;
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+    min-width: 0;
+    min-height: 0;
+    container-type: size;
+  }
+  svg {
+    width: min(100cqw, 100cqh);
+    height: min(100cqw, 100cqh);
+    touch-action: none;
+    user-select: none;
+  }
+  svg text {
+    pointer-events: none;
+    paint-order: stroke;
+    stroke: white;
+    stroke-width: 0.011;
+    stroke-linejoin: round;
+    font-weight: 600;
+  }
+  circle {
+    cursor: grab;
+  }
+  svg:active {
+    cursor: grabbing;
+  }
+  #fold {
+    position: absolute;
+    left: 8px;
+    top: 8px;
+    font-size: 18px;
+    line-height: 1;
+    padding: 4px 9px;
+  }
+  @media (max-width: 690px) {
+    body {
+      grid-template-columns: 100%;
+      grid-template-rows: minmax(0, 1fr) min(43dvh, 300px);
+    }
+    main {
+      grid-row: 1;
+    }
+    aside {
+      border-right: none;
+      border-top: 1px solid var(--line);
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      align-content: start;
+    }
+    header,
+    section,
+    aside &gt; footer {
+      padding: 9px 12px;
+    }
+    header {
+      font-size: 17px;
+      letter-spacing: 0;
+    }
+    header span:before {
+      width: 19px;
+      height: 19px;
+    }
+    .size-row {
+      padding: 7px 12px;
+    }
+    .line,
+    .row {
+      gap: 4px;
+      font-size: 14px;
+    }
+    .options {
+      grid-column: 1/-1;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 14px;
+    }
+    .key,
+    aside &gt; footer {
+      grid-column: 1/-1;
+    }
+    .formula {
+      font-size: 17px;
+      gap: 3px;
+      padding: 6px;
+    }
+    #result {
+      font-size: 15px;
+    }
+  }
+  @media (max-width: 450px) {
+    header {
+      grid-column: 1/-1;
+      padding: 6px 12px;
+    }
+    .size-row {
+      grid-column: 1/-1;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding-top: 0;
+    }
+    .size-row .line {
+      flex: none;
+    }
+    .size-row input {
+      margin: 0;
+    }
+    .row:has(#back) {
+      flex-wrap: wrap;
+    }
+    .row:has(#back) label {
+      width: 100%;
+    }
+  }
+  @media (max-width: 345px) {
+    aside {
+      grid-template-columns: 1fr;
+    }
+  }
+  body.closed {
+    grid-template-columns: 100%;
+    grid-template-rows: 100%;
+  }
+  body.closed aside {
+    display: none;
+  }
+  #count,
+  #tree-count {
+    overflow-wrap: anywhere;
+  }
+  .key .domain {
+    border: 1px solid black;
+    height: 10px;
+    background: #ffde17;
+  }
+
+  #warning {
+    color: #a12a17;
+  }
+  #fix {
+    margin-top: 6px;
+  }
+  #count {
+    font-variant-numeric: tabular-nums;
+  }
+  #zoom {
+    display: flex;
+    gap: 4px;
+    position: absolute;
+    right: 6px;
+    top: 7px;
+  }
+  #zoom button {
+    font-size: 14px;
+    padding: 4px 8px;
+  }
+  .key .purple {
+    border-color: #8a2367;
+  }
+&lt;/style&gt;
+&lt;aside&gt;
+  &lt;header&gt;
+    &lt;span&gt;Side pairings&lt;/span&gt;
+    &lt;button id=&quot;reset&quot;&gt;Reset&lt;/button&gt;
+  &lt;/header&gt;
+  &lt;section class=&quot;size-row&quot;&gt;
+    &lt;div class=&quot;line&quot;&gt;
+      &lt;label for=&quot;size&quot;&gt;Size&lt;/label&gt;
+      &lt;output id=&quot;pixels&quot; for=&quot;size&quot;&gt;&lt;/output&gt;
+    &lt;/div&gt;
+    &lt;input
+      type=&quot;range&quot;
+      id=&quot;size&quot;
+      min=&quot;200&quot;
+      max=&quot;1200&quot;
+      step=&quot;10&quot;
+      aria-label=&quot;Figure size in pixels&quot;
+    /&gt;
+  &lt;/section&gt;
+  &lt;section&gt;
+    &lt;label&gt;
+      &lt;select id=&quot;mode&quot; aria-label=&quot;Pair the sides&quot;&gt;
+        &lt;option&gt;Opposite · AC, BD&lt;/option&gt;
+        &lt;option&gt;Adjacent · AB, CD&lt;/option&gt;
+        &lt;option&gt;Adjacent · AD, BC&lt;/option&gt;
+      &lt;/select&gt;
+    &lt;/label&gt;
+    &lt;div class=&quot;tabs&quot;&gt;
+      &lt;button id=&quot;first&quot;&gt;&lt;/button&gt;
+      &lt;button id=&quot;second&quot;&gt;&lt;/button&gt;
+    &lt;/div&gt;
+    &lt;div id=&quot;mapping&quot;&gt;&lt;/div&gt;
+    &lt;small&gt;Drag p and q around the boundary. The selected map sends p to q.&lt;/small&gt;
+  &lt;/section&gt;
+  &lt;section&gt;
+    &lt;div class=&quot;row&quot;&gt;
+      &lt;label for=&quot;p&quot; style=&quot;color: #1856ad&quot;&gt;p&lt;/label&gt;
+      &lt;output id=&quot;pv&quot;&gt;&lt;/output&gt;
+    &lt;/div&gt;
+    &lt;input id=&quot;p&quot; type=&quot;range&quot; min=&quot;0&quot; max=&quot;360&quot; step=&quot;.1&quot; /&gt;
+    &lt;div class=&quot;row&quot;&gt;
+      &lt;label for=&quot;q&quot; style=&quot;color: #b03927&quot;&gt;q&lt;/label&gt;
+      &lt;output id=&quot;qv&quot;&gt;&lt;/output&gt;
+    &lt;/div&gt;
+    &lt;input id=&quot;q&quot; type=&quot;range&quot; min=&quot;0&quot; max=&quot;360&quot; step=&quot;.1&quot; /&gt;
+    &lt;small id=&quot;warning&quot; role=&quot;status&quot;&gt;&lt;/small&gt;
+    &lt;button hidden id=&quot;fix&quot;&gt;Choose compatible points&lt;/button&gt;
+    &lt;div id=&quot;length&quot;&gt;&lt;/div&gt;
+  &lt;/section&gt;
+  &lt;section&gt;
+    &lt;div class=&quot;row&quot;&gt;
+      &lt;label for=&quot;power&quot;&gt;
+        Word length
+        &lt;i&gt;n&lt;/i&gt;
+        =
+        &lt;output id=&quot;n&quot;&gt;&lt;/output&gt;
+      &lt;/label&gt;
+      &lt;button id=&quot;back&quot; aria-label=&quot;Previous iterate&quot;&gt;−&lt;/button&gt;
+      &lt;button id=&quot;play&quot; aria-label=&quot;Play iterations&quot;&gt;▶&lt;/button&gt;
+      &lt;button id=&quot;next&quot; aria-label=&quot;Next iterate&quot;&gt;+&lt;/button&gt;
+    &lt;/div&gt;
+    &lt;input id=&quot;power&quot; type=&quot;range&quot; min=&quot;0&quot; max=&quot;20&quot; value=&quot;0&quot; step=&quot;1&quot; /&gt;
+    &lt;footer&gt;
+      &lt;span&gt;0&lt;/span&gt;
+      &lt;span&gt;20&lt;/span&gt;
+    &lt;/footer&gt;
+    &lt;small id=&quot;count&quot;&gt;&lt;/small&gt;
+  &lt;/section&gt;
+  &lt;section class=&quot;options&quot;&gt;
+    &lt;label&gt;
+      &lt;input type=&quot;checkbox&quot; checked id=&quot;sides&quot; /&gt;
+      Domains
+    &lt;/label&gt;
+    &lt;label&gt;
+      &lt;input type=&quot;checkbox&quot; checked id=&quot;axes&quot; /&gt;
+      Axes
+    &lt;/label&gt;
+    &lt;label&gt;
+      &lt;input type=&quot;checkbox&quot; checked id=&quot;images&quot; /&gt;
+      Axis images
+    &lt;/label&gt;
+    &lt;label&gt;
+      &lt;input type=&quot;checkbox&quot; id=&quot;tree&quot; /&gt;
+      Orbit tree
+    &lt;/label&gt;
+    &lt;label&gt;
+      &lt;input type=&quot;checkbox&quot; id=&quot;ends&quot; /&gt;
+      Endpoints
+    &lt;/label&gt;
+  &lt;/section&gt;
+  &lt;section class=&quot;key&quot;&gt;
+    &lt;small id=&quot;tree-count&quot; hidden&gt;&lt;/small&gt;
+    &lt;div&gt;
+      &lt;span&gt;&lt;/span&gt;
+      Selected axis
+    &lt;/div&gt;
+    &lt;div&gt;
+      &lt;span class=&quot;dashed&quot;&gt;&lt;/span&gt;
+      Other axis and its images
+    &lt;/div&gt;
+    &lt;div&gt;
+      &lt;span class=&quot;domain&quot;&gt;&lt;/span&gt;
+      Domain images
+    &lt;/div&gt;
+    &lt;div&gt;
+      &lt;span class=&quot;purple&quot;&gt;&lt;/span&gt;
+      Orbit tree
+    &lt;/div&gt;
+  &lt;/section&gt;
+&lt;/aside&gt;
+&lt;main&gt;
+  &lt;svg viewBox=&quot;-1.18 -1.18 2.36 2.36&quot; aria-label=&quot;Schottky polygon and axes&quot;&gt;&lt;/svg&gt;
+  &lt;button id=&quot;fold&quot; aria-label=&quot;Toggle controls&quot;&gt;«&lt;/button&gt;
+  &lt;div id=&quot;zoom&quot;&gt;
+    &lt;button id=&quot;out&quot; aria-label=&quot;Zoom out&quot;&gt;−&lt;/button&gt;
+    &lt;button id=&quot;home&quot; aria-label=&quot;Reset zoom&quot;&gt;1×&lt;/button&gt;
+    &lt;button id=&quot;in&quot; aria-label=&quot;Zoom in&quot;&gt;+&lt;/button&gt;
+  &lt;/div&gt;
+&lt;/main&gt;
+&lt;script&gt;
+  const encoded = document.querySelector(&#x27;meta[name=&quot;graph-settings&quot;]&#x27;)?.content;
+  const graph = encoded ? JSON.parse(decodeURIComponent(encoded)) : {};
+  if (graph.font) document.body.style.fontFamily = graph.font;
+  const $ = (id) =&gt; document.getElementById(id);
+  const disk = document.querySelector(&quot;svg&quot;);
+  const { PI, cos, sin, atan2, tan, tanh, atanh, hypot, min, max, abs } = Math;
+  const tau = 2 * PI,
+    wrap = (x) =&gt; ((x % tau) + tau) % tau,
+    clamp = (x, a, b) =&gt; min(b, max(a, x));
+
+  // Complex numbers are pairs of real coordinates. An isometry [a,b] acts
+  // by z ↦ (az+b)/(conj(b)z+conj(a)), with |a|²−|b|² = 1.
+  const unit = (t) =&gt; [cos(t), sin(t)];
+  const angle = ([x, y]) =&gt; atan2(y, x);
+  const add = ([x, y], [u, v]) =&gt; [x + u, y + v];
+  const mul = ([x, y], [u, v]) =&gt; [x * u - y * v, x * v + y * u];
+  const scale = ([x, y], k) =&gt; [x * k, y * k];
+  const conj = ([x, y]) =&gt; [x, -y];
+  function apply([a, b], z) {
+    const den = add(mul(conj(b), z), conj(a));
+    return scale(mul(add(mul(a, z), b), conj(den)), 1 / (den[0] ** 2 + den[1] ** 2));
+  }
+  function compose([a, b], [c, d]) {
+    return [add(mul(a, c), mul(b, conj(d))), add(mul(a, d), mul(b, conj(c)))];
+  }
+  const inverse = ([a, b]) =&gt; [conj(a), scale(b, -1)];
+  const rotate = (t) =&gt; [unit(t / 2), [0, 0]];
+  const translate = (t) =&gt; [
+    [Math.cosh(t / 2), 0],
+    [Math.sinh(t / 2), 0],
+  ];
+
+  // Send the oriented real diameter (-1,1) to the side (u,v).
+  function sideFrame([u, v]) {
+    const h = wrap(v - u) / 2;
+    const r = cos(h) / (1 + sin(h));
+    return compose(rotate(u + h), compose(translate(2 * atanh(r)), rotate(PI / 2)));
+  }
+  // On the real diameter&#x27;s boundary chart, log |(1+z)/(1-z)| is
+  // translated by t under translate(t). A half-turn negates it.
+  function coordinate(frame, theta) {
+    const [x, y] = apply(inverse(frame), unit(theta));
+    return {
+      side: Math.sign(y),
+      distance: Math.log(hypot(1 + x, y) / hypot(1 - x, y)),
+      valid: abs(y) &gt; 1e-7,
+    };
+  }
+  function idealPoint(frame, t, sign) {
+    return wrap(angle(apply(frame, [tanh(t), sign / Math.cosh(t)])));
+  }
+  function pairing(source, target, p, q) {
+    const from = coordinate(source, p),
+      to = coordinate(target, q);
+    if (!from.valid || !to.valid || from.side === to.side) return null;
+    return compose(
+      target,
+      compose(translate(from.distance + to.distance), compose(rotate(PI), inverse(source))),
+    );
+  }
+  function axis([a, b]) {
+    // Fixed points satisfy Im(conj(b) z) = Im(a) on the unit circle.
+    const phi = angle(b),
+      delta = Math.asin(clamp(a[1] / hypot(...b), -1, 1));
+    return [phi + delta, phi + PI - delta];
+  }
+  function image(map, line) {
+    return line.map((t) =&gt; angle(apply(map, unit(t))));
+  }
+
+  const pairings = [
+    [
+      [0, 2],
+      [1, 3],
+    ],
+    [
+      [0, 1],
+      [2, 3],
+    ],
+    [
+      [0, 3],
+      [1, 2],
+    ],
+  ];
+  const letters = &quot;ABCD&quot;;
+  const regular = () =&gt; Array.from({ length: 8 }, (_, i) =&gt; wrap(((i - 0.5) * PI) / 4));
+  let angles = graph.positions?.length === 8 ? graph.positions.slice() : regular();
+  let mode = 0,
+    selected = 0,
+    marks = [],
+    origin = [0, 0],
+    drag = null,
+    timer = null;
+  const gaps = angles.map((t, i) =&gt; wrap(angles[(i + 1) % 8] - t));
+  if (!gaps.every((g) =&gt; g &gt; 0.05199) || abs(gaps.reduce((sum, g) =&gt; sum + g, 0) - tau) &gt; 1e-7)
+    angles = regular();
+  let frames, maps, axes;
+  const activePair = () =&gt; pairings[mode][selected];
+  const sideName = (i) =&gt; letters[i];
+  const linesOfPolygon = () =&gt; Array.from({ length: 4 }, (_, i) =&gt; angles.slice(2 * i, 2 * i + 2));
+
+  // Convert the former signed distances to boundary correspondences. Opposite
+  // offsets leave their sum, and hence the user&#x27;s original isometry, unchanged.
+  function initialMarks(old = [0, 0, 0, 0]) {
+    const charts = linesOfPolygon().map(sideFrame);
+    return pairings[mode].flatMap(([a, b], i) =&gt; {
+      let best = -1,
+        chosen;
+      for (const offset of [0.65, -0.65, 1, -1, 1.6, -1.6, 2, -2, 0]) {
+        const p = idealPoint(charts[a], old[2 * i] + offset, 1);
+        const q = idealPoint(charts[b], old[2 * i + 1] - offset, -1);
+        const gap = (x, y) =&gt; abs(wrap(x - y + PI) - PI);
+        const score = min(gap(p, q), ...angles.flatMap((t) =&gt; [gap(p, t), gap(q, t)]));
+        if (score &gt; best) {
+          best = score;
+          chosen = [p, q];
+        }
+      }
+      return chosen;
+    });
+  }
+  const saved = graph.pairing;
+  if (
+    [6, 8].includes(saved?.length) &amp;&amp;
+    [0, 1, 2].includes(saved[0]) &amp;&amp;
+    [0, 1].includes(saved[1]) &amp;&amp;
+    saved.every(Number.isFinite)
+  ) {
+    [mode, selected] = saved;
+    if (saved.length === 8) {
+      marks = saved.slice(2, 6).map(wrap);
+      if (hypot(...saved.slice(6)) &lt; 1) origin = saved.slice(6);
+    } else marks = initialMarks(saved.slice(2));
+  } else marks = initialMarks();
+
+  function geometry() {
+    const lines = linesOfPolygon();
+    frames = lines.map(sideFrame);
+    maps = pairings[mode].map(([a, b], i) =&gt;
+      pairing(frames[a], frames[b], marks[2 * i], marks[2 * i + 1]),
+    );
+    axes = maps.map((map) =&gt; map &amp;&amp; axis(map));
+    return lines;
+  }
+  // Reuse the SVG nodes as points move.
+  const nodes = new Map();
+  const layers = [&quot;base&quot;, &quot;images&quot;, &quot;axes&quot;, &quot;sides&quot;, &quot;tree&quot;, &quot;points&quot;].map(() =&gt; {
+    const group = document.createElementNS(&quot;http://www.w3.org/2000/svg&quot;, &quot;g&quot;);
+    disk.append(group);
+    return group;
+  });
+  let visible;
+  function node(id, tag, attrs, text) {
+    let el = nodes.get(id);
+    if (!el) {
+      el = document.createElementNS(&quot;http://www.w3.org/2000/svg&quot;, tag);
+      nodes.set(id, el);
+      const layer =
+        id === &quot;copyTree&quot; || id === &quot;copyVertices&quot;
+          ? 4
+          : id.startsWith(&quot;copy&quot;)
+            ? 1
+            : id === &quot;active&quot; || id === &quot;other&quot; || id.startsWith(&quot;axisCopy&quot;)
+              ? 2
+              : id.startsWith(&quot;side&quot;)
+                ? 3
+                : tag === &quot;text&quot; || attrs[&quot;data-handle&quot;]
+                  ? 5
+                  : 0;
+      layers[layer].append(el);
+    }
+    visible.add(id);
+    if (el.lastAttributes !== attrs) {
+      for (const [key, value] of Object.entries(attrs)) el.setAttribute(key, value);
+      el.lastAttributes = attrs;
+    }
+    if (text !== undefined) el.textContent = text;
+    return el;
+  }
+  const xy = ([x, y]) =&gt; [x, -y];
+  const boundary = (t) =&gt; xy(unit(t));
+  function arc([u, v]) {
+    const d = wrap(v - u),
+      r = tan(min(d, tau - d) / 2);
+    return (r &gt; 1e6 ? &quot;L &quot; : &quot;A &quot; + r + &quot; &quot; + r + &quot; 0 0 &quot; + (d &gt; PI ? 0 : 1) + &quot; &quot;) + boundary(v);
+  }
+  function line(id, ends, color, width, dash = &quot;none&quot;, opacity = 1) {
+    const gap = wrap(ends[1] - ends[0]);
+    if (min(gap, tau - gap) &lt; 1e-10) return;
+    node(id, &quot;path&quot;, {
+      d: &quot;M &quot; + boundary(ends[0]) + &quot; &quot; + arc(ends),
+      fill: &quot;none&quot;,
+      stroke: color,
+      &quot;stroke-width&quot;: width,
+      &quot;stroke-dasharray&quot;: dash,
+      opacity,
+      &quot;vector-effect&quot;: &quot;non-scaling-stroke&quot;,
+    });
+  }
+  function label(id, z, text, color = &quot;#111&quot;, fontSize = 0.083) {
+    node(
+      id,
+      &quot;text&quot;,
+      {
+        x: z[0],
+        y: -z[1],
+        fill: color,
+        &quot;text-anchor&quot;: &quot;middle&quot;,
+        &quot;dominant-baseline&quot;: &quot;central&quot;,
+        &quot;font-size&quot;: fontSize,
+      },
+      text,
+    );
+  }
+  function point(id, z, color, r) {
+    node(id, &quot;circle&quot;, {
+      cx: z[0],
+      cy: -z[1],
+      r,
+      fill: color,
+      stroke: &quot;white&quot;,
+      &quot;stroke-width&quot;: 0.007 / zoom,
+      &quot;data-handle&quot;: id,
+    });
+  }
+  // A finite edge of the orbit tree is the minor arc orthogonal to the rim.
+  function edge([x, y], [u, v]) {
+    const cross = x * v - y * u;
+    if (abs(cross) &lt; 1e-13) return &quot;M &quot; + x + &quot; &quot; + -y + &quot; L &quot; + u + &quot; &quot; + -v;
+    const chord = hypot(x - u, y - v);
+    // The radius is at least half the chord, including near the unit circle.
+    const radius = max(chord / 2, (chord * hypot(1 - x * u - y * v, cross)) / (2 * abs(cross)));
+    const op =
+      radius &gt; 1e6 ? &quot; L &quot; : &quot; A &quot; + radius + &quot; &quot; + radius + &quot; 0 0 &quot; + (cross &gt; 0 ? 1 : 0) + &quot; &quot;;
+    return &quot;M &quot; + x + &quot; &quot; + -y + op + u + &quot; &quot; + -v;
+  }
+  // Keep the coefficients bounded. A common real scale does not change
+  // the Möbius map. Its inverse and composition work projectively too.
+  function product(left, right) {
+    const [a, b] = compose(left, right);
+    const factor = 1 / hypot(...a);
+    return [scale(a, factor), scale(b, factor)];
+  }
+  const identity = [
+    [1, 0],
+    [0, 0],
+  ];
+  const maxDepth = 20;
+  let zoom = 1,
+    center = [0, 0];
+  let tree = false;
+  const levelCount = (n) =&gt; 2 * 3 ** n - 1;
+
+  // A parent stores the four oriented boundary intervals of its polygon.
+  // Crossing one side reverses that side. All the other vertices of the
+  // child lie in order in this ONE interval, even across the angle cut.
+  function childSides(map, source, [start, end]) {
+    const sides = Array(4);
+    sides[source] = [end, start + tau];
+    let last = start;
+    for (let k = 1; k &lt; 4; k++) {
+      const i = (source + k) % 4;
+      const pair = [];
+      for (const theta of [angles[2 * i], angles[2 * i + 1]]) {
+        const t = angle(apply(map, unit(theta)));
+        // Lift near the centre of the known interval instead of reducing
+        // a tiny negative round-off error modulo a whole turn.
+        const lift = t + tau * Math.round(((start + end) / 2 - t) / tau);
+        last = clamp(lift, last, end);
+        pair.push(last);
+      }
+      sides[i] = pair;
+    }
+    return sides;
+  }
+  function domainPath(sides, source) {
+    // Begin at the target cap&#x27;s start. The last geodesic is shared
+    // with the parent. Use the known positive gap lengths for rim arcs.
+    let t = sides[source][1] - tau;
+    let path = &quot;M &quot; + boundary(t);
+    for (let k = 1; k &lt;= 4; k++) {
+      const [u, v] = sides[(source + k) % 4];
+      if (u - t &gt; 1e-12) path += &quot; A 1 1 0 &quot; + (u - t &gt; PI ? 1 : 0) + &quot; 0 &quot; + boundary(u);
+      if (v - u &gt; 1e-12) path += &quot; &quot; + arc([u, v]);
+      t = v;
+    }
+    return path + &quot; Z&quot;;
+  }
+
+  // The orbit point need not lie in the fundamental domain. If it is
+  // distance R outside it, enlarge the visual bound by exp(R).
+  function orbitExpansion() {
+    let expansion = 1;
+    for (const frame of frames) {
+      const [x, y] = apply(inverse(frame), origin);
+      if (y &lt; 0)
+        expansion = max(expansion, Math.exp(Math.asinh((-2 * y) / max(1e-14, 1 - x * x - y * y))));
+    }
+    return expansion;
+  }
+  function insideDisk(map, z) {
+    const w = apply(map, z);
+    const r = hypot(...w);
+    if (!Number.isFinite(r)) return null;
+    return r &gt;= 1 ? scale(w, (1 - Number.EPSILON) / r) : w;
+  }
+
+  // Breadth first, with one parent for every reduced word. The last letter
+  // is applied first, so appending g joins w(o) to w(g(o)).
+  function walk(depth, forTree, pixels, visit, expansion = forTree ? orbitExpansion() : 1) {
+    const generators = maps.flatMap((g) =&gt; [g, inverse(g)]);
+    const targets = pairings[mode].flatMap(([a, b]) =&gt; [b, a]);
+    const root = linesOfPolygon().map(([u, v]) =&gt; [u, u + wrap(v - u)]);
+    const queue = [{ map: identity, last: -1, level: 0, point: origin, sides: root }];
+
+    const stats = { visited: 1, pruned: false, limited: false };
+    const limit = 24000;
+    for (let head = 0; head &lt; queue.length; head++) {
+      const parent = queue[head];
+      if (parent.level &gt;= depth) continue;
+      // Keep sibling groups together when the next level exceeds the budget.
+      if (stats.visited + 3 &gt; limit) {
+        stats.limited = true;
+        return stats;
+      }
+      for (let j = 0; j &lt; 4; j++) {
+        if ((j ^ 1) === parent.last) continue;
+        const cap = parent.sides[targets[j]];
+        const width = cap[1] - cap[0];
+        const map = product(parent.map, generators[j]);
+        const source = targets[j ^ 1];
+        const level = parent.level + 1;
+        const point = forTree ? insideDisk(map, origin) : null;
+        if (forTree &amp;&amp; !point) {
+          stats.pruned = true;
+          continue;
+        }
+        const tiny = width * pixels * expansion &lt; 0.35;
+        // Always visit the first eight levels. Past that, only expand
+        // branches whose descendants can still be distinguished on screen.
+        const descend = level &lt; depth &amp;&amp; !(tiny &amp;&amp; level &gt;= 8);
+        const sides =
+          descend || (!forTree &amp;&amp; width * pixels &gt;= 0.12) ? childSides(map, source, cap) : null;
+        const child = { map, level, last: j, sides, point };
+        stats.visited++;
+        visit(child, parent, source, width);
+        if (descend) queue.push(child);
+        else if (level &lt; depth) stats.pruned = true;
+      }
+    }
+    return stats;
+  }
+  function status(stats, depth) {
+    const total = levelCount(depth).toLocaleString(&quot;en-US&quot;);
+    const count = stats.visited.toLocaleString(&quot;en-US&quot;);
+    if (stats.limited) return count + &quot; of &quot; + total + &quot; · drawing limit&quot;;
+    if (stats.pruned) return count + &quot; of &quot; + total + &quot; · subpixel branches omitted&quot;;
+    return total + (depth === 0 ? &quot; word&quot; : &quot; words&quot;);
+  }
+
+  function pathStyle(parts, stroke, width, extra = {}) {
+    return {
+      d: parts.join(&quot; &quot;),
+      fill: &quot;none&quot;,
+      stroke,
+      &quot;stroke-width&quot;: width,
+      &quot;vector-effect&quot;: &quot;non-scaling-stroke&quot;,
+      &quot;stroke-linecap&quot;: &quot;round&quot;,
+      &quot;stroke-linejoin&quot;: &quot;round&quot;,
+      ...extra,
+    };
+  }
+
+  // Separate caches let o move without recomputing the tiling and vice versa.
+  let domainCache, treeCache;
+  function makeDomains(depth, pixels) {
+    const fills = Array.from({ length: depth + 1 }, () =&gt; []);
+    const axesPaths = [];
+    const stats = walk(depth, false, pixels, (child, parent, source, width) =&gt; {
+      if (width * pixels &lt; 0.12) return;
+      if ($(&quot;sides&quot;).checked) fills[child.level].push(domainPath(child.sides, source));
+      if ($(&quot;images&quot;).checked) {
+        // The last generator preserves its own axis, already drawn by its parent.
+        const ends = image(child.map, axes[1 - (child.last &gt;&gt; 1)]);
+        const gap = abs(wrap(ends[1] - ends[0] + PI) - PI);
+        if (gap * pixels &gt; 0.15) axesPaths.push(&quot;M &quot; + boundary(ends[0]) + &quot; &quot; + arc(ends));
+      }
+    });
+    const paths = [];
+    for (let k = 1; k &lt;= depth; k++) {
+      if (!fills[k].length) continue;
+      paths.push([
+        &quot;copyDomain&quot; + k,
+        pathStyle(fills[k], graph.sides ?? &quot;#000&quot;, 1.35, {
+          fill: graph.fill ?? &quot;#ffde17&quot;,
+          &quot;fill-opacity&quot;: ((graph.shading ?? 100) / 100) * Math.pow(0.6, k),
+        }),
+      ]);
+    }
+    if (axesPaths.length)
+      paths.push([
+        &quot;axisCopyAll&quot;,
+        pathStyle(axesPaths, &quot;#85858a&quot;, 1.2, { &quot;stroke-dasharray&quot;: &quot;4 3&quot; }),
+      ]);
+    return { paths, stats };
+  }
+  // Cache the reduced-word tree independently of the orbit root. Inside a
+  // distance band, dragging o only needs a new evaluation of each map.
+  let skeleton;
+  function makeTree(depth, pixels, baseKey) {
+    const expansion = depth &lt;= 8 ? 1 : 2 ** Math.ceil(Math.log2(orbitExpansion()));
+    const key = baseKey + &quot;:&quot; + depth + &quot;:&quot; + expansion;
+    if (skeleton?.key !== key) {
+      const words = [];
+      const stats = walk(
+        depth,
+        true,
+        pixels,
+        (child, parent) =&gt; {
+          child.index = words.length;
+          words.push({ map: child.map, parent: parent.index ?? -1 });
+        },
+        expansion,
+      );
+      skeleton = { key, words, stats };
+    }
+
+    const edges = [],
+      vertices = [],
+      points = [];
+    for (const word of skeleton.words) {
+      const parent = word.parent &lt; 0 ? origin : points[word.parent];
+      const point = insideDisk(word.map, origin);
+      points.push(point);
+      if (!point || !parent) continue;
+      const distance = hypot(point[0] - parent[0], point[1] - parent[1]);
+      // Measure the actual incoming edge before suppressing subpixel details.
+      if (distance * pixels &gt; 0.02) edges.push(edge(parent, point));
+      if (distance * pixels &gt; 2) vertices.push(&quot;M &quot; + point[0] + &quot; &quot; + -point[1] + &quot;h0.000000001&quot;);
+    }
+    const paths = [];
+    if (edges.length) paths.push([&quot;copyTree&quot;, pathStyle(edges, &quot;#942063&quot;, 1.9)]);
+    if (vertices.length) paths.push([&quot;copyVertices&quot;, pathStyle(vertices, &quot;#942063&quot;, 4)]);
+    return { paths, stats: skeleton.stats };
+  }
+  function renderWords(depth) {
+    $(&quot;tree-count&quot;).hidden = !tree;
+    const bad = maps.indexOf(null);
+    $(&quot;fix&quot;).hidden = bad &lt; 0;
+    $(&quot;warning&quot;).textContent =
+      bad &lt; 0
+        ? &quot;&quot;
+        : &quot;No orientation-preserving pairing for &quot; +
+          pairings[mode][bad].map(sideName).join(&quot; → &quot;) +
+          &quot;. Move p or q across a paired endpoint.&quot;;
+    if (bad &gt;= 0) {
+      $(&quot;count&quot;).textContent = &quot;Word images paused.&quot;;
+      $(&quot;tree-count&quot;).textContent = &quot;Orbit paused.&quot;;
+      return;
+    }
+    const pixels = (max(disk.clientWidth, 1) * zoom) / 2.36;
+    const baseKey = JSON.stringify([angles, marks, mode, pixels]);
+    const domainKey = baseKey + [depth, $(&quot;sides&quot;).checked, $(&quot;images&quot;).checked].join(&quot;:&quot;);
+    const treeKey = baseKey + [depth, ...origin].join(&quot;:&quot;);
+    if (domainCache?.key !== domainKey)
+      domainCache = { key: domainKey, ...makeDomains(depth, pixels) };
+    for (const [id, attrs] of domainCache.paths) node(id, &quot;path&quot;, attrs);
+    $(&quot;count&quot;).textContent = status(domainCache.stats, depth);
+    if (!tree) return;
+    if (treeCache?.key !== treeKey)
+      treeCache = { key: treeKey, ...makeTree(depth, pixels, baseKey) };
+    for (const [id, attrs] of treeCache.paths) node(id, &quot;path&quot;, attrs);
+    const stats = treeCache.stats;
+    $(&quot;tree-count&quot;).textContent =
+      stats.limited || stats.pruned ? &quot;Tree: &quot; + status(stats, depth) : &quot;Drag o to move the root.&quot;;
+  }
+  let scheduled = 0;
+  function scheduleDraw() {
+    if (!scheduled) scheduled = requestAnimationFrame(draw);
+  }
+  function draw() {
+    if (scheduled) cancelAnimationFrame(scheduled);
+    scheduled = 0;
+    updateTracks();
+    visible = new Set();
+    const lines = geometry();
+    const power = Number($(&quot;power&quot;).value);
+    tree = $(&quot;tree&quot;).checked;
+    node(&quot;backdrop&quot;, &quot;circle&quot;, {
+      r: 1,
+      fill: &quot;#fff&quot;,
+      style: &quot;cursor:default&quot;,
+    });
+
+    let outline = &quot;M &quot; + boundary(angles[0]);
+    lines.forEach(([u, v], i) =&gt; {
+      const next = angles[(2 * i + 2) % 8];
+      outline +=
+        &quot; &quot; + arc([u, v]) + &quot; A 1 1 0 &quot; + (wrap(next - v) &gt; PI ? 1 : 0) + &quot; 0 &quot; + boundary(next);
+    });
+    node(&quot;region&quot;, &quot;path&quot;, {
+      d: outline + &quot; Z&quot;,
+      fill: graph.fill ?? &quot;#ffde17&quot;,
+      &quot;fill-opacity&quot;: (graph.shading ?? 100) / 100,
+    });
+    node(&quot;rim&quot;, &quot;circle&quot;, {
+      r: 1,
+      fill: &quot;none&quot;,
+      stroke: &quot;black&quot;,
+      &quot;stroke-width&quot;: 1.65,
+      &quot;vector-effect&quot;: &quot;non-scaling-stroke&quot;,
+    });
+
+    const extent = 2.36 / zoom;
+    disk.setAttribute(
+      &quot;viewBox&quot;,
+      [center[0] - extent / 2, -center[1] - extent / 2, extent, extent].join(&quot; &quot;),
+    );
+    renderWords(power);
+    if ($(&quot;axes&quot;).checked) {
+      if (axes[1 - selected]) line(&quot;other&quot;, axes[1 - selected], &quot;#858585&quot;, 1.7, &quot;6 4&quot;);
+      if (axes[selected]) line(&quot;active&quot;, axes[selected], &quot;#707070&quot;, 2.3);
+    }
+    lines.forEach(([u, v], i) =&gt; {
+      line(&quot;side&quot; + i, [u, v], graph.sides ?? &quot;#000&quot;, graph.lineWidth ?? 2.5);
+      label(&quot;name&quot; + i, scale(unit(u + wrap(v - u) / 2), 1.083), letters[i]);
+    });
+    angles.forEach((t, i) =&gt; {
+      point(&quot;end&quot; + i, unit(t), &quot;black&quot;, 0.022 / zoom);
+      if ($(&quot;ends&quot;).checked)
+        label(
+          &quot;number&quot; + i,
+          scale(unit(t), 1.072),
+          letters[i &gt;&gt; 1] + (i % 2 ? &quot;₂&quot; : &quot;₁&quot;),
+          &quot;#222&quot;,
+          0.055,
+        );
+    });
+    [&quot;p&quot;, &quot;q&quot;].forEach((id, i) =&gt; {
+      const t = marks[2 * selected + i],
+        z = unit(t),
+        color = i ? &quot;#bc3924&quot; : &quot;#1757b6&quot;;
+      point(id, z, color, 0.03 / zoom);
+      label(id + &quot;label&quot;, scale(z, 1 - 0.084 / zoom), id, color, 0.082 / zoom);
+      $(id + &quot;v&quot;).textContent = ((t * 180) / PI).toFixed(1) + &quot;°&quot;;
+    });
+    if (tree) {
+      point(&quot;o&quot;, origin, &quot;#8a2367&quot;, 0.03 / zoom);
+      label(&quot;oLabel&quot;, add(origin, [0.057 / zoom, 0.053 / zoom]), &quot;o&quot;, &quot;#8a2367&quot;, 0.08 / zoom);
+    }
+    for (const [id, el] of nodes)
+      if (!visible.has(id)) {
+        el.remove();
+        nodes.delete(id);
+      }
+
+    $(&quot;n&quot;).textContent = power;
+    $(&quot;length&quot;).textContent = maps[selected]
+      ? &quot;Translation length  &quot; + (2 * Math.acosh(max(1, abs(maps[selected][0][0])))).toFixed(3)
+      : &quot;&quot;;
+  }
+  function controls() {
+    $(&quot;mode&quot;).selectedIndex = mode;
+    pairings[mode].forEach(([a, b], i) =&gt; {
+      const button = $(i ? &quot;second&quot; : &quot;first&quot;);
+      button.textContent = sideName(a) + &quot; → &quot; + sideName(b);
+      button.setAttribute(&quot;aria-pressed&quot;, String(i === selected));
+    });
+    const [a, b] = activePair().map(sideName);
+    $(&quot;mapping&quot;).textContent = a + &quot;₁ → &quot; + b + &quot;₂,   &quot; + a + &quot;₂ → &quot; + b + &quot;₁,   p → q&quot;;
+    $(&quot;p&quot;).value = (marks[2 * selected] * 180) / PI;
+    $(&quot;q&quot;).value = (marks[2 * selected + 1] * 180) / PI;
+    draw();
+  }
+  function send(type, data) {
+    if (graph.id &amp;&amp; window.parent !== window)
+      window.parent.postMessage({ type: &quot;geodesics:&quot; + type, ...data }, &quot;*&quot;);
+  }
+  function saveMap() {
+    send(&quot;pairing&quot;, { pairing: [mode, selected, ...marks, ...origin] });
+  }
+  function stop() {
+    clearInterval(timer);
+    timer = null;
+    $(&quot;play&quot;).textContent = &quot;▶&quot;;
+  }
+  function setPower(n) {
+    $(&quot;power&quot;).value = clamp(n, 0, maxDepth);
+    draw();
+  }
+  $(&quot;mode&quot;).onchange = () =&gt; {
+    mode = $(&quot;mode&quot;).selectedIndex;
+    marks = initialMarks();
+    controls();
+    saveMap();
+  };
+  [&quot;first&quot;, &quot;second&quot;].forEach(
+    (id, i) =&gt;
+      ($(id).onclick = () =&gt; {
+        selected = i;
+        controls();
+        saveMap();
+      }),
+  );
+  [&quot;p&quot;, &quot;q&quot;].forEach((id, i) =&gt; {
+    $(id).oninput = () =&gt; {
+      marks[2 * selected + i] = wrap((Number($(id).value) * PI) / 180);
+      draw();
+    };
+    $(id).onchange = saveMap;
+  });
+  for (const id of [&quot;axes&quot;, &quot;sides&quot;, &quot;images&quot;, &quot;ends&quot;, &quot;power&quot;, &quot;tree&quot;])
+    $(id).oninput = () =&gt; {
+      stop();
+      draw();
+    };
+  $(&quot;back&quot;).onclick = () =&gt; {
+    stop();
+    setPower(Number($(&quot;power&quot;).value) - 1);
+  };
+  $(&quot;next&quot;).onclick = () =&gt; {
+    stop();
+    setPower(Number($(&quot;power&quot;).value) + 1);
+  };
+  $(&quot;play&quot;).onclick = () =&gt; {
+    if (timer) return stop();
+    if (Number($(&quot;power&quot;).value) === maxDepth) setPower(0);
+    $(&quot;play&quot;).textContent = &quot;Ⅱ&quot;;
+    timer = setInterval(() =&gt; {
+      setPower(Number($(&quot;power&quot;).value) + 1);
+      if (Number($(&quot;power&quot;).value) === maxDepth) stop();
+    }, 850);
+  };
+  $(&quot;reset&quot;).onclick = () =&gt; {
+    stop();
+    zoom = 1;
+    center = [0, 0];
+    $(&quot;home&quot;).textContent = &quot;1×&quot;;
+    origin = [0, 0];
+    angles = regular();
+    mode = selected = 0;
+    marks = initialMarks();
+    $(&quot;power&quot;).value = 0;
+    $(&quot;tree&quot;).checked = false;
+    controls();
+    send(&quot;save&quot;, { positions: angles });
+    saveMap();
+  };
+  $(&quot;fold&quot;).onclick = () =&gt; {
+    $(&quot;fold&quot;).textContent = document.body.classList.toggle(&quot;closed&quot;) ? &quot;»&quot; : &quot;«&quot;;
+  };
+  if (graph.sidebar === false) $(&quot;fold&quot;).onclick();
+  $(&quot;size&quot;).value = graph.size ?? 720;
+  $(&quot;pixels&quot;).textContent = $(&quot;size&quot;).value + &quot; px&quot;;
+  function changeSize(commit) {
+    const size = Number($(&quot;size&quot;).value);
+    $(&quot;pixels&quot;).textContent = size + &quot; px&quot;;
+    disk.style.maxWidth = disk.style.maxHeight = size + &quot;px&quot;;
+    send(&quot;size&quot;, { size, commit });
+  }
+  $(&quot;size&quot;).oninput = () =&gt; changeSize(false);
+  $(&quot;size&quot;).onchange = () =&gt; changeSize(true);
+
+  $(&quot;fix&quot;).onclick = () =&gt; {
+    const valid = initialMarks();
+    maps.forEach((map, i) =&gt; {
+      if (!map) {
+        marks[2 * i] = valid[2 * i];
+        marks[2 * i + 1] = valid[2 * i + 1];
+      }
+    });
+    controls();
+    saveMap();
+  };
+  function setZoom(value) {
+    zoom = clamp(value, 1, 128);
+    if (zoom === 1) center = [0, 0];
+    $(&quot;home&quot;).textContent = zoom + &quot;×&quot;;
+    draw();
+  }
+  $(&quot;in&quot;).onclick = () =&gt; setZoom(zoom * 2);
+  $(&quot;out&quot;).onclick = () =&gt; setZoom(zoom / 2);
+  $(&quot;home&quot;).onclick = () =&gt; setZoom(1);
+  function cursor(event) {
+    const box = drag?.box ?? disk.getBoundingClientRect();
+    return [
+      center[0] + (((event.clientX - box.left) / box.width - 0.5) * 2.36) / zoom,
+      center[1] + ((0.5 - (event.clientY - box.top) / box.height) * 2.36) / zoom,
+    ];
+  }
+  disk.onpointerdown = (e) =&gt; {
+    if (drag || e.button !== 0) return;
+    const z = cursor(e),
+      candidates = angles
+        .map(unit)
+        .concat([unit(marks[2 * selected]), unit(marks[2 * selected + 1])]);
+    if (tree) candidates.push(origin);
+    let best = max(0.039, (2.36 * 15) / disk.clientWidth) / zoom,
+      index = -1;
+    candidates.forEach((v, i) =&gt; {
+      const d = hypot(v[0] - z[0], v[1] - z[1]);
+      if (d &lt; best) {
+        best = d;
+        index = i;
+      }
+    });
+    // Near the rim the root can overlap an ideal endpoint. Prefer the
+    // handle actually hit, even if the other centre is a little closer.
+    const hit = e.target?.getAttribute?.(&quot;data-handle&quot;);
+    if (hit === &quot;o&quot; &amp;&amp; tree) index = 10;
+    else if (hit === &quot;p&quot; || hit === &quot;q&quot;) index = hit === &quot;p&quot; ? 8 : 9;
+    if (index &lt; 0 &amp;&amp; zoom === 1) return;
+    stop();
+    drag = { index, id: e.pointerId, box: disk.getBoundingClientRect(), last: angle(z) };
+    if (index &lt; 0) {
+      drag.start = z;
+    } else if (index &lt; 8) {
+      const t = angles[index];
+      drag.t = t;
+      drag.low = t - wrap(t - angles[(index + 7) % 8]) + 0.052;
+      drag.high = t + wrap(angles[(index + 1) % 8] - t) - 0.052;
+    }
+    disk.setPointerCapture(e.pointerId);
+  };
+  disk.onpointermove = (e) =&gt; {
+    if (drag?.id !== e.pointerId) return;
+    const z = cursor(e),
+      index = drag.index;
+    if (index &lt; 0) {
+      center = add(center, add(drag.start, scale(z, -1)));
+      center = center.map((v) =&gt; clamp(v, -1, 1));
+    } else if (index &lt; 8) {
+      if (hypot(...z) &lt; 0.02) return;
+      const t = angle(z);
+      drag.t += wrap(t - drag.last + PI) - PI;
+      drag.last = t;
+      angles[index] = wrap(clamp(drag.t, drag.low, drag.high));
+    } else {
+      if (index === 10) origin = scale(z, min(1, 0.995 / max(0.0001, hypot(...z))));
+      else {
+        if (hypot(...z) &lt; 0.01) return;
+        const t = wrap(angle(z));
+        marks[2 * selected + index - 8] = t;
+        $(index === 8 ? &quot;p&quot; : &quot;q&quot;).value = (t * 180) / PI;
+      }
+    }
+    scheduleDraw();
+  };
+  disk.onpointerup = (e) =&gt; {
+    if (drag?.id !== e.pointerId) return;
+    if (scheduled) draw();
+    if (drag.index &lt; 0) {
+      drag = null;
+      return;
+    }
+    if (drag.index &lt; 8) send(&quot;save&quot;, { positions: angles });
+    saveMap();
+    drag = null;
+  };
+  disk.onlostpointercapture = (e) =&gt; {
+    if (e.pointerId === drag?.id) drag = null;
+  };
+  controls();
+
+  new ResizeObserver(scheduleDraw).observe(disk);
+  // Reflect slider values after a drag, an animation step or a reset.
+  function updateTracks() {
+    const ranges = document.querySelectorAll(&#x27;aside input[type=&quot;range&quot;]&#x27;);
+    for (const range of ranges) {
+      const fraction =
+        (Number(range.value) - Number(range.min)) / (Number(range.max) - Number(range.min) || 1);
+      const progress = 100 * fraction + &quot;%&quot;;
+      if (range.style.getPropertyValue(&quot;--progress&quot;) !== progress) {
+        range.style.setProperty(&quot;--progress&quot;, progress);
+      }
+    }
+  }
+  document.querySelector(&quot;aside&quot;).addEventListener(&quot;input&quot;, updateTracks);
+  updateTracks();
+&lt;/script&gt;
+"></iframe></div>
+<h2 id="classification">classification</h2>
+
+              </article>
+
+              
+            </main>
+          </section>
+        
+      </div>
+    </div>
+
+    
+    <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+      <symbol id="file" viewBox="0 0 24 24">
+        <path d="M6 3h8l5 5v13H6zM14 3v6h5"/>
+      </symbol>
+      <symbol id="sidebar" viewBox="0 0 24 24">
+        <rect x="2" y="4" width="20" height="16" rx="2"/><path d="M9 4v16"/>
+      </symbol>
+      <symbol id="expand" viewBox="0 0 24 24">
+        <path d="M9 4H4v5m11-5h5v5M4 15v5h5m6 0h5v-5"/>
+      </symbol>
+      <symbol id="contract" viewBox="0 0 24 24">
+        <path d="M4 9h5V4m6 0v5h5M4 15h5v5m6 0v-5h5"/>
+      </symbol>
+      <symbol id="back" viewBox="0 0 24 24">
+        <path d="M20 12H4m7-7-7 7 7 7"/>
+      </symbol>
+      <symbol id="search" viewBox="0 0 24 24">
+        <circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/>
+      </symbol>
+    </svg>
+
+    
+    <script>
+      window.MathJax = {
+        tex: {
+          inlineMath: [["$", "$"]],
+          
+          macros: { xRightarrow: ["\\overset{#1}{\\Longrightarrow}", 1] },
+          
+        },
+        svg: { fontCache: "local" },
+        options: { enableMenu: false },
+        startup: {
+          async pageReady() {
+            await MathJax.tex2svgPromise("\\newcommand{\\N}{\\mathbb{N}}\n\\newcommand{\\Q}{\\mathbb{Q}}\n\\newcommand{\\Z}{\\mathbb{Z}}\n\\newcommand{\\R}{\\mathbb{R}}\n\\newcommand{\\C}{\\mathbb{C}}\n\\newcommand{\\H}{\\mathbb{H}}\n\\newcommand{\\O}{\\mathbb{O}}\n\\newcommand{\\F}{\\mathbb{F}}\n\\newcommand{\\g}{\\text{g}}\n\n\\newcommand{\\cosec}[1]{\\mathrm{cosec} #1}\n\n% Derivatives\n\n\\newcommand{\\dd}{\\mathrm{d}}\n\\newcommand{\\ddn}[2]{\\mathrm{d}^{#1} #2}\n\n\\newcommand{\\dv}[1]{\\frac{\\mathrm{d}}{\\mathrm{d} #1}}\n\\newcommand{\\dvf}[2]{\\frac{\\mathrm{d} #1}{\\mathrm{d} #2}}\n\\newcommand{\\dvfn}[3]{\\frac{\\mathrm{d}^{#1} #2}{\\mathrm{d} #3^{#1}}}\n\n\\newcommand{\\pdvf}[2]{\\frac{\\partial #1}{\\partial #2}}\n\\newcommand{\\dpartial}{\\overset{ \\int  }{\\partial}}\n\\newcommand{\\dpvf}[2]{\\frac{\\dpartial #1}{\\partial #2}}\n\n\\newcommand{\\DD}{\\mathfrak{D}}\n\n\n\\newcommand{\\xsim}[1]{\\overset{#1}{\\sim}}\n\n% Algebra\n\\newcommand{\\ip}[1]{\\left\\langle #1 \\right\\rangle}\n\\newcommand{\\norm}[1]{\\left\\Vert #1 \\right\\Vert}\n\n\\newcommand{\\orb}[2]{\\mathrm{orb}_#1 (#2)}\n\\newcommand{\\stab}[2]{\\mathrm{stab}_#1 (#2)}\n\n\\newcommand{\\coker}{\\mathrm{coker}}\n\n\n% Categories\n% \\renewcommand{\\hom}[1]{\\mathsf{Hom_{\\Large #1}}}\n\\newcommand{\\mor}[1]{\\mathrm{#1}}\n\\newcommand{\\cat}[1]{\\mathsf{#1}}\n\n\\newcommand{\\nrm}[1]{\\text{#1 }}\n\\newcommand{\\nit}[1]{\\mathit{#1}}\n\\newcommand{\\nsf}[1]{\\mathsf{#1}}\n\\newcommand{\\nbit}[1]{\\mathbfit{#1}}\n\\newcommand{\\goth}[1]{\\mathfrak{#1}}\n\\newcommand{\\sct}[1][ ]{\\mathbfsfup{\\Gamma #1}}\n\\newcommand{\\mdu}[2]{\\mathop{Mod}_{#1}^{#2}}\n\n\\newcommand{\\isom}{\\cong}\n\\newcommand{\\im}{\\mathrm{im}\\ }\n\n\\def \\T {T}\n\n% Symbol font\n\\newcommand{\\LMsymbol}[1]{\\unicode[Mono]{#1}}\n\n% Save original symbols\n\\let\\LMin\\in\n\\let\\LMnotin\\notin\n\\let\\LMexists\\exists\n\\let\\LMforall\\forall\n\\let\\LMemptyset\\emptyset\n\\let\\LMvarnothing\\varnothing\n\\let\\LMland\\land\n\\let\\LMwedge\\wedge\n\\let\\LMlor\\lor\n\\let\\LMvee\\vee\n\\let\\LMsim\\sim\n\\let\\LMto\\to\n\\let\\LMrightarrow\\rightarrow\n\\let\\LMleftrightarrow\\leftrightarrow\n\n\\newcommand{\\lm}[1]{%\n  % Substitute symbols\n  \\def\\in{\\mathrel{\\LMsymbol{x2208}}}%\n  \\def\\notin{\\mathrel{\\LMsymbol{x2209}}}%\n  \\def\\exists{\\LMsymbol{x2203}}%\n  \\def\\forall{\\LMsymbol{x2200}}%\n  \\def\\emptyset{\\LMsymbol{x2205}}%\n  \\def\\varnothing{\\LMsymbol{x2205}}%\n  \\def\\land{\\mathbin{\\LMsymbol{x2227}}}%\n  \\let\\wedge\\land\n  \\def\\lor{\\mathbin{\\LMsymbol{x2228}}}%\n  \\let\\vee\\lor\n  \\def\\sim{\\mathrel{\\LMsymbol{x223C}}}%\n  \\def\\to{\\mathrel{\\LMsymbol{x2192}}}%\n  \\let\\rightarrow\\to\n  \\def\\leftrightarrow{\\mathrel{\\LMsymbol{x2194}}}%\n  % Render\n  \\boxed{\\mathtt{#1}}%\n  % Restore originals\n  \\let\\in\\LMin\n  \\let\\notin\\LMnotin\n  \\let\\exists\\LMexists\n  \\let\\forall\\LMforall\n  \\let\\emptyset\\LMemptyset\n  \\let\\varnothing\\LMvarnothing\n  \\let\\land\\LMland\n  \\let\\wedge\\LMwedge\n  \\let\\lor\\LMlor\n  \\let\\vee\\LMvee\n  \\let\\sim\\LMsim\n  \\let\\to\\LMto\n  \\let\\rightarrow\\LMrightarrow\n  \\let\\leftrightarrow\\LMleftrightarrow\n}\n\n\\newcommand{\\ln}[1]{  \\left\\langle \\bbox[#424242, 5px]{\\mathtt{#1}} \\right\\rangle}\n\n% cd\n\n% \\newcommand{\\ra}[1]{\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\xrightarrow{\\quad#1\\quad}\\!\\!\\!\\!\\!\\!\\!\\!}\n% \\newcommand{\\da}[1]{\\left\\downarrow{\\scriptstyle#1}\\vphantom{\\displaystyle\\int_0^1}\\right.}\n% \\newcommand{\\ua}[1]{\\left\\uparrow{\\scriptstyle#1}\\vphantom{\\displaystyle\\int_0^1}\\right.}\n\n\n\\newcommand{\\ra}[1]{\\kern-1.5ex\\xrightarrow{\\ \\ #1\\ \\ }\\phantom{}\\kern-1.5ex}\n\\newcommand{\\ras}[1]{\\kern-1.5ex\\xrightarrow{\\ \\ \\smash{#1}\\ \\ }\\phantom{}\\kern-1.5ex}\n\\newcommand{\\da}[1]{\\bigg\\downarrow\\raise.5ex\\rlap{\\scriptstyle#1}}\n\\newcommand{\\ua}[1]{\\bigg\\uparrow\\raise.5ex\\rlap{\\scriptstyle#1}}\n\n% left mapsto arrow\n\n\\newcommand{\\mapsfrom}{\\leftarrow\\!\\shortmid}\n\\newcommand{\\longmapsfrom}{\\longleftarrow\\!\\shortmid}\n\n\n\n\\newcommand{\\Sha}{\u0428}\n\n\n\\newcommand\\lq[2]{{_{\\Large #2}}\\big\\backslash{^{\\Large #1}}}\n\\newcommand\\rq[2]{{^{\\Large #1}} \\big/ {_{\\Large #2}}}\n\n\n\\renewcommand{\\emptyset}{\\varnothing}");
+            return MathJax.startup.defaultPageReady();
+          }
+        }
+      };
+    </script>
+    <script defer src="/wiki/math.js"></script>
+
+    
+    <script id="graph" type="application/json">[{"id": "igBwdhoIItlI1lEcK6vZQQ", "parents": [], "status": "", "title": "$3$-regular tree does not quasiisometrically embed in $\\R^{d}$"}, {"id": "tFakGu168iAP4Ugnh2gr1W", "parents": [], "status": "\u26a0\ufe0f", "title": "$\\C \\setminus \\left\\{ 0,1 \\right\\} \\isom_{\\cat{Man}_{\\C}} \\lq{\\R \\pmb{H}^{2}}{\\nit{PSL}_{2}(\\Z)[2]}$"}, {"id": "H3oEOiDsJvzCXHyMzgeMw9", "parents": [{"id": "Jb2vstdtIdjKy0VlxO2M2S", "title": "Schottky groups"}], "status": "", "title": "2 sided Schottky Fuchsian groups"}, {"id": "sD7QOghp64dmbLScj5QA9Q", "parents": [{"id": "Jb2vstdtIdjKy0VlxO2M2S", "title": "Schottky groups"}], "status": "", "title": "4 sided Schottky Fuchsian groups"}, {"id": "FgOWyjP9ISblBSemAkvsVn", "parents": [], "status": "", "title": "A 1-form is exact $\\iff$ integral is zero"}, {"id": "B9FMKDb4ra3AqNlXax9Zt5", "parents": [], "status": "", "title": "A sequence of pointwise convergent functions on a set"}, {"id": "TsSHWiAWEkBaOrxGWh7JUU", "parents": [{"id": "B9FMKDb4ra3AqNlXax9Zt5", "title": "A sequence of pointwise convergent functions on a set"}], "status": "", "title": "A sequence of pointwise convergent measurable functions"}, {"id": "BeRB1r3MNXRZ03EUSLAPO0", "parents": [], "status": "\u26a0\ufe0f", "title": "Amenable normal subgroups of discrete subgroups and conformal density at infinity"}, {"id": "F7knmIo8Qgpv9DsuxgFwxH", "parents": [], "status": "", "title": "Average of elements in an ordered field"}, {"id": "5VcQyed7PYJqIKpZiHIwQe", "parents": [], "status": "", "title": "Base expansion of $[0,1]$"}, {"id": "tGwr4Br4Bbt8EGV4x4Qay8", "parents": [], "status": "", "title": "Conformal density at infinity"}, {"id": "7yYwoI0GL2CST1b16HMaa6", "parents": [], "status": "", "title": "Conservative and dissipative"}, {"id": "4TpHFcU8ZJcn0MUEqGhZvn", "parents": [], "status": "", "title": "Covering space of a topological space"}, {"id": "uTXBdgQuxUnqqiQoquOivj", "parents": [], "status": "", "title": "Euler product"}, {"id": "B6b0X8MYjitY6t3lUeOBnj", "parents": [], "status": "", "title": "Exponential growth rate of a Gromov hyperbolic group"}, {"id": "f4u7pQCVAOImwpaXi6ZO9s", "parents": [{"id": "h4aWFkELzP82TujXBN04uF", "title": "Fixed point of a continuous endomorphism on the compact ball"}], "status": "", "title": "Fixed point of a continuous endomorphism on a compact convex set"}, {"id": "h4aWFkELzP82TujXBN04uF", "parents": [], "status": "", "title": "Fixed point of a continuous endomorphism on the compact ball"}, {"id": "HI7V9Rab1Uqr5JeXwstV0H", "parents": [], "status": "", "title": "Holomorphic functions on open subsets of $\\C$"}, {"id": "IfOeV100vyFmUw2lafydY4", "parents": [], "status": "", "title": "Laplacian on compact hyperbolic surfaces"}, {"id": "2tbOvjKnV64PZNPNj9y1WP", "parents": [], "status": "", "title": "Local homeomorphisms between topological spaces"}, {"id": "SjfvfK1FtUG1SHN2qXnkYA", "parents": [], "status": "", "title": "Operator norm of a self-adjoint endomorphism is the angular displacement"}, {"id": "uPL6QzQT17EIa5hvdPIEbB", "parents": [], "status": "", "title": "Ordered fields with connected unit interval"}, {"id": "UQTsKFViPaWa0Y2JGHF4Lx", "parents": [], "status": "\ud83e\udeb4", "title": "Proper maps between topological spaces"}, {"id": "RTsn4RiKSeMAmg2URBixLH", "parents": [], "status": "", "title": "Rational approximation of holomorphic functions"}, {"id": "Jb2vstdtIdjKy0VlxO2M2S", "parents": [], "status": "", "title": "Schottky groups"}, {"id": "CFfBAwraOqj96hJnqzdpK0", "parents": [], "status": "", "title": "Set operations upto null sets"}, {"id": "Zu6v90wYn1iZnkauvbX8ue", "parents": [], "status": "", "title": "Space of monotone sequences in $\\N$"}, {"id": "3hMTvYl3wUXOaIG1woY9K2", "parents": [], "status": "", "title": "Spectral theorem for compact operators on a Hilbert space"}, {"id": "thZcyzml4BakN8qG5CFQqE", "parents": [], "status": "\u26a0\ufe0f", "title": "Spectrum of the Laplacian on a compact Riemann manifold possibly with boundary"}, {"id": "ktnzEOjcpDjrWyFadv1ufz", "parents": [{"id": "IfOeV100vyFmUw2lafydY4", "title": "Laplacian on compact hyperbolic surfaces"}], "status": "", "title": "Trace of the Laplacian on a compact hyperbolic surface"}, {"id": "u4nLTsU4Z6KY6v3390rJva", "parents": [], "status": "", "title": "Visual metrics at the boundary at infinity of CAT(0) Riemannian manifolds"}, {"id": "cvq5Fz2jsXyen5CUm4VcJG", "parents": [{"id": "4TpHFcU8ZJcn0MUEqGhZvn", "title": "Covering space of a topological space"}, {"id": "2tbOvjKnV64PZNPNj9y1WP", "title": "Local homeomorphisms between topological spaces"}], "status": "", "title": "When is a local homeomorphism between topological spaces a covering map?"}, {"id": "WUDIIg2edR7Myi7oodnZya", "parents": [], "status": "", "title": "Yamamoto\u0027s Schottky group"}]</script>
+    <script src="/wiki/stack.js"></script>
+  </body>
+</html>
